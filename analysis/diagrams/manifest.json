@@ -1,0 +1,27 @@
+{
+  "drawio": {
+    "pages": {
+      "fig2": "fig01_intervention",
+      "fig5": "fig03_model_information",
+      "fig6": "classical_imputer_workflows",
+      "fig7": "saits_and_brits_architectures"
+    },
+    "page_sha256": {
+      "fig2": "f5c69a05ba5a215e4e4c672aff81f85e1a6df9ea6583cd479439312251ba0ee0",
+      "fig5": "cbc67d71e9b4ea7f3b3ba062815a6dfe2afb7c60d02b55103c8aa7973d3cde98",
+      "fig6": "10838cdd55fe941963cc4d5357254ee417de2d5bbe22bb94128b374d3e546f2d",
+      "fig7": "b136d43972abe4564623ea6b30b31e5729379bced6f903f1184dae727b05db6e"
+    },
+    "raster_dpi": 300
+  },
+  "files": {
+    "fig01_intervention.png": "7964621d4adf28effdde00b2c3d7576e2f1a8b8d5beb225a4d50aa977aa6b3e4",
+    "fig01_intervention.pdf": "377185911d3af9b134e20b74ffabaeea6e298ab37aa497b2be3263078ff490f9",
+    "fig03_model_information.png": "30c05e5bcb50b47e6bb678b73adc27e4dadf8d03bc224126ccaae14cde211fdf",
+    "fig03_model_information.pdf": "0db39051ac767d6858c76ca0ea21641a7a5c319e665a9b24a3d32b16036a9dcf",
+    "classical_imputer_workflows.png": "616066616d8f5ada11b7dd6c1460ea526484801c917eda2db801c79558f1b166",
+    "classical_imputer_workflows.pdf": "576527aa9aba8792791a61fc7a41e9dff55f5f57b4dc63ec400066c7ce7cf20e",
+    "saits_and_brits_architectures.png": "4c376bdf29bb80814d94afdda02671b9dcd2b7bd2647d15a75841ff409b0ad54",
+    "saits_and_brits_architectures.pdf": "85c73cd35300836594e900311a12f08e93e4b559b90393f735aa270ee4f492a5"
+  }
+}

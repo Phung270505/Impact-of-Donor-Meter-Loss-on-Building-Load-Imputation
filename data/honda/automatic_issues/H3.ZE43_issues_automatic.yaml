@@ -1,0 +1,154 @@
+H3.ZE43@gap@1647681250:
+  applied_corrections: []
+  comment: gap, 0.431h from 2022-03-19T09:14:10Z to 2022-03-19T09:40:03Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1647682803
+  time_start: 1647681250
+H3.ZE43@gap@1648499223:
+  applied_corrections: []
+  comment: gap, 0.089h from 2022-03-28T20:27:03Z to 2022-03-28T20:32:23Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1648499543
+  time_start: 1648499223
+H3.ZE43@gap@1649402210:
+  applied_corrections: []
+  comment: gap, 0.133h from 2022-04-08T07:16:50Z to 2022-04-08T07:24:50Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1649402690
+  time_start: 1649402210
+H3.ZE43@gap@1655800507:
+  applied_corrections: []
+  comment: gap, 0.1h from 2022-06-21T08:35:07Z to 2022-06-21T08:41:08Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1655800868
+  time_start: 1655800507
+H3.ZE43@gap@1674893757:
+  applied_corrections: []
+  comment: gap, 0.167h from 2023-01-28T08:15:57Z to 2023-01-28T08:25:58Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1674894358
+  time_start: 1674893757
+H3.ZE43@gap@1682741719:
+  applied_corrections: []
+  comment: gap, 101.289h from 2023-04-29T04:15:19Z to 2023-05-03T09:32:41Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1683106361
+  time_start: 1682741719
+H3.ZE43@gap@1683119735:
+  applied_corrections: []
+  comment: gap, 0.171h from 2023-05-03T13:15:35Z to 2023-05-03T13:25:49Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1683120349
+  time_start: 1683119735
+H3.ZE43@gap@1683128382:
+  applied_corrections: []
+  comment: gap, 0.105h from 2023-05-03T15:39:42Z to 2023-05-03T15:46:00Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1683128760
+  time_start: 1683128382
+H3.ZE43@gap@1683132445:
+  applied_corrections: []
+  comment: gap, 0.127h from 2023-05-03T16:47:25Z to 2023-05-03T16:55:03Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1683132903
+  time_start: 1683132445
+H3.ZE43@gap@1686662324:
+  applied_corrections: []
+  comment: gap, 0.1h from 2023-06-13T13:18:44Z to 2023-06-13T13:24:44Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1686662684
+  time_start: 1686662324
+H3.ZE43@gap@1687527857:
+  applied_corrections: []
+  comment: gap, 329.337h from 2023-06-23T13:44:17Z to 2023-07-07T07:04:31Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1688713471
+  time_start: 1687527857
+H3.ZE43@gap@1698497639:
+  applied_corrections: []
+  comment: gap, 67.929h from 2023-10-28T12:53:59Z to 2023-10-31T08:49:45Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1698742185
+  time_start: 1698497639
+H3.ZE43@gap@1703094141:
+  applied_corrections: []
+  comment: gap, 22.404h from 2023-12-20T17:42:21Z to 2023-12-21T16:06:37Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1703174797
+  time_start: 1703094141
+H3.ZE43@gap@1703190222:
+  applied_corrections: []
+  comment: gap, 0.274h from 2023-12-21T20:23:42Z to 2023-12-21T20:40:08Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H3.ZE43
+  time_end: 1703191208
+  time_start: 1703190222

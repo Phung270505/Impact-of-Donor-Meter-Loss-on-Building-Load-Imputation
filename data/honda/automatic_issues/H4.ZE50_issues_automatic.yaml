@@ -1,0 +1,154 @@
+H4.ZE50@gap@1661317882:
+  applied_corrections: []
+  comment: gap, 0.125h from 2022-08-24T05:11:22Z to 2022-08-24T05:18:53Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1661318333
+  time_start: 1661317882
+H4.ZE50@gap@1674893753:
+  applied_corrections: []
+  comment: gap, 0.167h from 2023-01-28T08:15:53Z to 2023-01-28T08:25:54Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1674894354
+  time_start: 1674893753
+H4.ZE50@gap@1682741715:
+  applied_corrections: []
+  comment: gap, 101.289h from 2023-04-29T04:15:15Z to 2023-05-03T09:32:37Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1683106357
+  time_start: 1682741715
+H4.ZE50@gap@1683119729:
+  applied_corrections: []
+  comment: gap, 0.17h from 2023-05-03T13:15:29Z to 2023-05-03T13:25:42Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1683120342
+  time_start: 1683119729
+H4.ZE50@gap@1683128375:
+  applied_corrections: []
+  comment: gap, 0.105h from 2023-05-03T15:39:35Z to 2023-05-03T15:45:52Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1683128752
+  time_start: 1683128375
+H4.ZE50@gap@1683132437:
+  applied_corrections: []
+  comment: gap, 0.127h from 2023-05-03T16:47:17Z to 2023-05-03T16:54:54Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1683132894
+  time_start: 1683132437
+H4.ZE50@gap@1686662321:
+  applied_corrections: []
+  comment: gap, 0.1h from 2023-06-13T13:18:41Z to 2023-06-13T13:24:41Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1686662681
+  time_start: 1686662321
+H4.ZE50@gap@1687527854:
+  applied_corrections: []
+  comment: gap, 23.654h from 2023-06-23T13:44:14Z to 2023-06-24T13:23:28Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1687613008
+  time_start: 1687527854
+H4.ZE50@gap@1687630876:
+  applied_corrections: []
+  comment: gap, 0.117h from 2023-06-24T18:21:16Z to 2023-06-24T18:28:18Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1687631298
+  time_start: 1687630876
+H4.ZE50@gap@1687651253:
+  applied_corrections: []
+  comment: gap, 0.185h from 2023-06-25T00:00:53Z to 2023-06-25T00:11:58Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1687651918
+  time_start: 1687651253
+H4.ZE50@gap@1688368361:
+  applied_corrections: []
+  comment: gap, 0.108h from 2023-07-03T07:12:41Z to 2023-07-03T07:19:11Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1688368751
+  time_start: 1688368361
+H4.ZE50@gap@1698497636:
+  applied_corrections: []
+  comment: gap, 67.929h from 2023-10-28T12:53:56Z to 2023-10-31T08:49:41Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1698742181
+  time_start: 1698497636
+H4.ZE50@gap@1703094132:
+  applied_corrections: []
+  comment: gap, 22.405h from 2023-12-20T17:42:12Z to 2023-12-21T16:06:31Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1703174791
+  time_start: 1703094132
+H4.ZE50@gap@1703190216:
+  applied_corrections: []
+  comment: gap, 0.274h from 2023-12-21T20:23:36Z to 2023-12-21T20:40:02Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H4.ZE50
+  time_end: 1703191202
+  time_start: 1703190216

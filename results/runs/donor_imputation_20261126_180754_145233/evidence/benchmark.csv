@@ -1,0 +1,4 @@
+year,empirical_sources,empirical_target_instances,multi_meter_sources,empirical_targets,empirical_source_weeks,empirical_recipient_weeks,median_gap_hours,fraction_gap_le_1h,top_two_share,top_target,controlled_units,controlled_targets,controlled_blocks,selected_sources,source_pool
+2021,167,277,57,12,20,23,0.25,0.988023952096,0.694610778443,H3.Z71,208,38,26,167,172
+2022,353,502,144,11,27,26,0.5,0.991501416431,0.770538243626,H3.Z71,206,39,26,353,362
+2023,572,605,24,26,52,42,0.25,0.991258741259,0.917832167832,H3.Z71,240,40,43,572,3315

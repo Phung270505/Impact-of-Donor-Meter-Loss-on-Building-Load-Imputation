@@ -1,0 +1,92 @@
+{
+  "sources_sha256": {
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/benchmark/episodes.parquet": "298673488be18b770be600231e527fe9f8d27a9e73b2fe565b74ff8bf81a92e5",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/benchmark/manifest.parquet": "f4c4045d512d53bfb1b4e4b4facaaf27c54c8e7765b6afdb18485c55e0cfb723",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/config.json": "eb48ceb863731e1dc7dd3f754622190e80d992256ef3124fb90a441aec91459b",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/controlled/manifest.parquet": "f81a296023342247de9f6929ae72a6ce4f5418cdd32e6e4869a5c41fdbd16f9f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/controlled/masks.npz": "d8d66048b80dae38a366e2a866a6ddea5648c5ed609c2c292c9114c054b77ff2",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/brits_11.json": "a00a5b6a5a9a813134d7682df3f27b39e5a2ce15ff68c30e15a73458623b3fd9",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/brits_11_0025.npz": "8acd3231683f4689d05524e94414fa18905e18c5554ed2cb86e935b0cae3ceab",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/brits_11_0025.parquet": "0e364b1444a63d67b592d2932a82ad0bd81f30f40e67270e8336806c5027bc55",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/brits_11_0034.npz": "b2ca884016ffa302bf502716161114efa32a52062701354c389dd301b87af15c",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/brits_11_0034.parquet": "c0a16a67a9aab86a1655b55514296e5dae10cd1108fbf166675c2db50e9527f3",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/linear_det.json": "deafd03a057d32db614e595339e661c729b1144b09fae320f82fe7a29e86ac82",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/linear_det_0025.npz": "3d9f75987bb3592d196b2465dc1e12f686c05093da586f9791083ba3b866181b",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/linear_det_0025.parquet": "7fd832698b58053b941eaf7640b3add00576364e46686584bb64b0ea81b50b3f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/linear_det_0034.npz": "25f40c653acb182f1828050b2f37bf331cc2de36630f762a72dfe5099b64763f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/linear_det_0034.parquet": "027988b8855b1c322a7d5b34e2f60c39fac45a555acf5a53555a8d98709606c3",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/xgboost_11.json": "70374a532744657a9e9d03989250d2644ec55f26ee7571730d856398266630d4",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/xgboost_11_0025.npz": "cb62d150eff9c33cbe8ac554f4ec64bff5f67892b32cbb645f91035138370855",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/xgboost_11_0025.parquet": "216c4d693eb9a94196aa3d9d7aa256b9966cfd31c4e074ea516b96c0b7ddf08d",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/xgboost_11_0034.npz": "9a78ee76cc515bc6593a16e7f824d14f2a8b6468ab657d6596de342f9938dd9d",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/predictions/test/xgboost_11_0034.parquet": "67d66ca3c4700f15f1a0bc12197cfa59f01ad5b4f67cd022882b3bde9512b8d7",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/point_results.parquet": "e883b96ee63706b82c1ff4a83a02361c0de6d45e62a0975908be7586090e5ab3",
+    "code/src/energy_gap/models/classical.py": "1444f66638665cf96dbae98c8127898d39563a00aee695b9f6b4da587d51dc8d",
+    "code/src/energy_gap/models/neural.py": "de7cd4b3c5211a66d64872c6855dedfce43e55a5c4dbbf4f356cbcfaf246de9a",
+    "code/src/energy_gap/models/structured.py": "0979b690cf730fdf830290b0753eec5541fab91af933f7f76185013e41a3f0de",
+    "results/runs/donor_imputation_20261126_180754_145233/reference/inventory.parquet": "9ecc8a42a37c6455d19007e3cfe2cc7516d167f3a6d2b51522091f2d6228986b",
+    "results/runs/donor_imputation_20261126_180754_145233/reference/observed.parquet": "5946adf50d3167b0a3eb59b6845a25eb5242f4108c9573b8531a0fef0894c842",
+    "results/runs/donor_imputation_20261126_180754_145233/reference/values.parquet": "98a6f490fd9567654b777203d74c9c03f6c08936f0ee9f4e6f33e8d232ff025f"
+  },
+  "font": "arial.ttf",
+  "mask_example": {
+    "pair_id": "0d4d2738ef8af59c6f3c",
+    "window_start": "2023-01-01 00:00:00+00:00",
+    "channels": [
+      "H1.Z20",
+      "H1.Z15",
+      "H1.Z27"
+    ],
+    "mask_state_keys": [
+      "visible",
+      "natural_gap",
+      "target_withheld",
+      "other_withheld"
+    ]
+  },
+  "prediction_examples": [
+    {
+      "pair_id": "93c114c8a1814ed4b094",
+      "quantile": 10,
+      "brits_delta_seed_mean": -0.011961456724678188,
+      "target": "H1.Z10",
+      "window_start": "2023-04-30 00:00:00+00:00"
+    },
+    {
+      "pair_id": "aafc80a79f02b42bb5d6",
+      "quantile": 90,
+      "brits_delta_seed_mean": 0.3271264699047029,
+      "target": "H3.Z46",
+      "window_start": "2023-11-19 00:00:00+00:00"
+    }
+  ],
+  "run_id": "donor_imputation_20261126_180754_145233",
+  "figure_order": [
+    "honda_coverage_and_gaps",
+    "fig01_intervention",
+    "honda_window_and_masks",
+    "fig02_composition",
+    "fig03_model_information",
+    "classical_imputer_workflows",
+    "saits_and_brits_architectures",
+    "fig04_power_grid",
+    "fig05_donor_effects",
+    "paired_reconstruction_examples",
+    "fig06_robustness"
+  ],
+  "drawio": {
+    "pages": {
+      "fig2": "fig01_intervention",
+      "fig5": "fig03_model_information",
+      "fig6": "classical_imputer_workflows",
+      "fig7": "saits_and_brits_architectures"
+    },
+    "page_sha256": {
+      "fig2": "f5c69a05ba5a215e4e4c672aff81f85e1a6df9ea6583cd479439312251ba0ee0",
+      "fig5": "cbc67d71e9b4ea7f3b3ba062815a6dfe2afb7c60d02b55103c8aa7973d3cde98",
+      "fig6": "10838cdd55fe941963cc4d5357254ee417de2d5bbe22bb94128b374d3e546f2d",
+      "fig7": "b136d43972abe4564623ea6b30b31e5729379bced6f903f1184dae727b05db6e"
+    },
+    "raster_dpi": 300
+  }
+}

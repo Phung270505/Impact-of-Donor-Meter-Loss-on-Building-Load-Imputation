@@ -1,0 +1,110 @@
+H2.ZE65@gap@1674893755:
+  applied_corrections: []
+  comment: gap, 0.167h from 2023-01-28T08:15:55Z to 2023-01-28T08:25:55Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1674894355
+  time_start: 1674893755
+H2.ZE65@gap@1682741716:
+  applied_corrections: []
+  comment: gap, 101.29h from 2023-04-29T04:15:16Z to 2023-05-03T09:32:39Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1683106359
+  time_start: 1682741716
+H2.ZE65@gap@1683119730:
+  applied_corrections: []
+  comment: gap, 0.171h from 2023-05-03T13:15:30Z to 2023-05-03T13:25:45Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1683120345
+  time_start: 1683119730
+H2.ZE65@gap@1683128378:
+  applied_corrections: []
+  comment: gap, 0.105h from 2023-05-03T15:39:38Z to 2023-05-03T15:45:55Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1683128755
+  time_start: 1683128378
+H2.ZE65@gap@1683132440:
+  applied_corrections: []
+  comment: gap, 0.127h from 2023-05-03T16:47:20Z to 2023-05-03T16:54:58Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1683132898
+  time_start: 1683132440
+H2.ZE65@gap@1686662322:
+  applied_corrections: []
+  comment: gap, 0.1h from 2023-06-13T13:18:42Z to 2023-06-13T13:24:42Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1686662682
+  time_start: 1686662322
+H2.ZE65@gap@1687527855:
+  applied_corrections: []
+  comment: gap, 23.654h from 2023-06-23T13:44:15Z to 2023-06-24T13:23:29Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1687613009
+  time_start: 1687527855
+H2.ZE65@gap@1687630877:
+  applied_corrections: []
+  comment: gap, 0.118h from 2023-06-24T18:21:17Z to 2023-06-24T18:28:23Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1687631303
+  time_start: 1687630877
+H2.ZE65@gap@1687651254:
+  applied_corrections: []
+  comment: gap, 0.185h from 2023-06-25T00:00:54Z to 2023-06-25T00:12:00Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1687651920
+  time_start: 1687651254
+H2.ZE65@gap@1698497637:
+  applied_corrections: []
+  comment: gap, 67.929h from 2023-10-28T12:53:57Z to 2023-10-31T08:49:42Z
+  correction: interpolate
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H2.ZE65
+  time_end: 1698742182
+  time_start: 1698497637

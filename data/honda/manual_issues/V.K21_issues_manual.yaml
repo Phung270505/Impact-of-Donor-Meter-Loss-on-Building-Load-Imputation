@@ -1,0 +1,26 @@
+V.K21@gap@1529712000:
+  applied_corrections: []
+  comment: gap, 0.0h from 2018-06-23T00:00:00Z to 2018-10-22T07:00:00Z
+  correction: substitute_V.K21
+  correction_params: {}
+  details:
+    stuck: true
+  reason: gap
+  reference: V.K21
+  time_end: 1540191600
+  time_start: 1529712000
+V.K21@gap@1546905600:
+  applied_corrections: []
+  comment: gap, 0.0h from 2019-01-08T00:00:00Z to 2020-04-08T00:00:00Z
+  correction: substitute_V.K21
+  correction_params: {}
+  details:
+    stuck: true
+  reason: gap
+  reference: V.K21
+  time_end: 1586304000
+  time_start: 1546905600
+
+
+
+

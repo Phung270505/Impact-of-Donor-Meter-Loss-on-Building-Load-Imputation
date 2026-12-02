@@ -1,0 +1,8 @@
+{
+  "shape": [
+    210336,
+    57
+  ],
+  "observed_fraction": 0.8390619286501664,
+  "reference_rule": "W; UTC; 15-min means requiring all 15 observed minute slots; no filling; conflicting duplicates and P issue intervals plus 15-min buffer excluded; no corrected/reduced values; >=30 days internal-fit observations"
+}

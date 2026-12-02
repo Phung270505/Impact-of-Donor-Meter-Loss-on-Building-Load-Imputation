@@ -1,0 +1,40 @@
+revision: independent_20261117
+scope: donor_imputation
+prior_honda_test_exposure: true
+prior_uci_test_exposure: true
+point_tuning: power_error_equal_masked_meter_window_weights
+neural_early_stopping: power_error
+energy_backbone_selection: not_applicable
+softimpute_primary_iterations: 500
+softimpute_sensitivity_iterations: 50
+uci:
+  fit_samples: 1152
+  validation_samples: 384
+  gap_steps:
+  - 4
+  - 24
+  - 96
+  - 288
+  support_loss:
+  - 0
+  - 0.5
+  - 1
+  target_gap_balance: every_target_covers_all_gap_lengths
+  fit_target_gap_support_balance: all_12_cells_per_target
+  cohort: same_48_development_selected_customers
+  outcome_based_exclusions: false
+primary_interval_metric: normalized_interval_score_90
+coverage_noninferiority_margin: 0.02
+bootstrap_replicates: 5000
+seeds:
+- 11
+- 22
+- 33
+time_limits: none
+after_research: tables_figures_metrics_and_result_validation
+manuscript_policy: replace_old_quantitative_claims_only_from_verified_new_results
+result_reuse: own_run_only
+shared_inputs:
+- source_code
+- raw_measurements
+- audited_observation_cache

@@ -1,0 +1,320 @@
+{
+  "study": "honda_donor_imputation",
+  "point_selection_metric": "power",
+  "research": {
+    "version": "support_sensitivity_v4",
+    "status": "independent_final_rerun",
+    "prior_test_exposure": true,
+    "prior_uci_test_exposure": true,
+    "empirical_census": true,
+    "primary_track": "controlled",
+    "primary_point_model": "best_fixed",
+    "calibrated_models": [],
+    "primary_method": "sensitivity_cqr",
+    "primary_comparators": [
+      "cqr",
+      "path_full"
+    ],
+    "controlled": {
+      "enabled": true,
+      "design": "balanced_meter_blocks",
+      "max_source_episodes": 240,
+      "gap_steps": [
+        4,
+        24,
+        96,
+        288
+      ],
+      "minimum_baseline_support": 0.7,
+      "max_targets_per_block": 8,
+      "max_meter_fraction": 0.05,
+      "minimum_test_targets": 20,
+      "minimum_test_blocks": 20
+    },
+    "paper_id": "donor_imputation",
+    "analysis_scope": "point",
+    "result_reuse": "own_run_only",
+    "inference_role": "secondary_temporal"
+  },
+  "calibration": {
+    "alphas": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "secondary_level_methods": [
+      "pooled_scale",
+      "cqr_gap",
+      "cqr",
+      "cqr_conditional",
+      "path_full",
+      "conditional_path",
+      "block_bootstrap",
+      "local_weighted",
+      "sensitivity_cqr",
+      "sensitivity_one",
+      "sensitivity_no_availability",
+      "sensitivity_random",
+      "sensitivity_matched"
+    ],
+    "head_grid": [
+      {
+        "n_estimators": 100,
+        "max_depth": 2,
+        "reg_lambda": 10
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 2,
+        "reg_lambda": 1
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "reg_lambda": 10
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "reg_lambda": 1
+      }
+    ],
+    "minimum_tuning_units": 15,
+    "bootstrap_draws": 300,
+    "residual_block_steps": 8,
+    "local_bandwidth": 2.0,
+    "local_minimum_ess": 30,
+    "covariance_ridge": 0.05
+  },
+  "validation": {
+    "enabled": false,
+    "folds": [],
+    "transfer_groups": [
+      "emission_lab",
+      "servers",
+      "offices"
+    ],
+    "review_fractions": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "large_error_quantile": 0.9,
+    "simulation_replicates": 200,
+    "minimum_backtest_blocks": 20
+  },
+  "data_root": "data/honda",
+  "cache_dir": "results/work/donor_imputation_20261126_180754_145233/reference",
+  "registry": "code/config/meters.yaml",
+  "frequency": "15min",
+  "timezone": "Europe/Berlin",
+  "window_steps": 672,
+  "context_steps": 96,
+  "min_gap_steps": 1,
+  "max_gap_steps": 288,
+  "stride_steps": 96,
+  "split": {
+    "train": [
+      "2020-04-01",
+      "2022-01-01"
+    ],
+    "meta": [
+      "2022-01-01",
+      "2022-04-01"
+    ],
+    "calibration": [
+      "2022-04-01",
+      "2022-07-01"
+    ],
+    "test": [
+      "2022-07-01",
+      "2023-01-01"
+    ]
+  },
+  "mask_train_start": "2018-01-01",
+  "onset_minutes": 15,
+  "issue_buffer_minutes": 15,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "models": [
+    "linear",
+    "seasonal",
+    "seasonal_blend",
+    "ridge",
+    "xgboost",
+    "kalman",
+    "softimpute",
+    "extratrees",
+    "saits",
+    "brits"
+  ],
+  "internal_fit_fraction": 0.8,
+  "sampling_seed": 11,
+  "manifest_seed": 11,
+  "max_episodes_per_split": 300,
+  "train_min_valid_fraction": 0.5,
+  "support_top_k": 10,
+  "support_min_pairs": 1000,
+  "bootstrap_replicates": 5000,
+  "alpha": 0.1,
+  "support_threshold": 0.5,
+  "min_group_episodes": 30,
+  "prediction_chunk": 128,
+  "tuning": {
+    "ridge_alphas": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "xgboost_depths": [
+      3,
+      5
+    ],
+    "xgboost_trees": [
+      200,
+      400
+    ],
+    "xgboost_learning_rate": 0.05,
+    "seasonal_blend_weights": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1
+    ],
+    "residual_blend_weights": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "min_target_labels": 64,
+    "max_target_labels": 12000,
+    "extratrees_trees": [
+      200,
+      400
+    ],
+    "extratrees_min_leaf": [
+      2,
+      10
+    ],
+    "softimpute_shrinkage": [
+      0.01,
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "error_head": {
+    "n_estimators": 100,
+    "max_depth": 2,
+    "learning_rate": 0.05,
+    "reg_lambda": 10,
+    "min_child_weight": 5
+  },
+  "training": {
+    "softimpute_max_iterations": 500,
+    "layers": 2,
+    "heads": 4,
+    "epochs": 50,
+    "patience": 5,
+    "batch_size": 8,
+    "hidden": 32,
+    "dropout": 0.0,
+    "learning_rate": 0.001,
+    "cpu_threads": 6,
+    "normalizations": [
+      "train_standard",
+      "observed_context"
+    ],
+    "model_devices": {
+      "saits": "cuda",
+      "brits": "cpu"
+    },
+    "model_cpu_threads": {
+      "brits": 1
+    },
+    "model_inference_batch": {
+      "saits": 8,
+      "brits": 64
+    }
+  },
+  "budget": {
+    "tracking_only": true
+  },
+  "budget_scope": "honda_donor_imputation",
+  "execution": {
+    "mode": "full"
+  },
+  "panel_meters": [
+    "H1.Z10",
+    "H1.Z11",
+    "H1.Z12",
+    "H1.Z13",
+    "H1.Z14",
+    "H1.Z15",
+    "H1.Z16",
+    "H1.Z17",
+    "H1.Z18",
+    "H1.Z19",
+    "H1.Z20",
+    "H1.Z21",
+    "H1.Z22",
+    "H1.Z23",
+    "H1.Z24",
+    "H1.Z25",
+    "H1.Z26",
+    "H1.Z27",
+    "H1.Z28",
+    "H1.Z29",
+    "H1.Z310",
+    "H2.T.Z30",
+    "H2.T.Z31",
+    "H2.T.Z32",
+    "H2.T.Z33",
+    "H2.T.Z34",
+    "H2.Z311",
+    "H2.Z35",
+    "H2.Z351",
+    "H2.Z36",
+    "H2.Z361",
+    "H2.Z61",
+    "H2.Z62",
+    "H2.Z63",
+    "H2.Z64",
+    "H2.Z65",
+    "H2.Z66",
+    "H2.Z67",
+    "H2.Z68",
+    "H2.Z69",
+    "H2.Z70",
+    "H3.Z312",
+    "H3.Z40",
+    "H3.Z41",
+    "H3.Z42",
+    "H3.Z43",
+    "H3.Z44",
+    "H3.Z45",
+    "H3.Z46",
+    "H3.Z47",
+    "H3.Z49",
+    "H3.Z71",
+    "H4.Z50",
+    "H4.Z51",
+    "V.Z81",
+    "V.Z82",
+    "V.Z84"
+  ],
+  "panel_exclusions": {}
+}

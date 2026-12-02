@@ -1,0 +1,46 @@
+{
+  "run_id": "donor_imputation_20261126_180754_145233",
+  "paper_id": "donor_imputation",
+  "research_inputs_sha256": {
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/benchmark/manifest.parquet": "1bfeaeeef0cecc380d8a856b103b3252fb1ee1181a0a6600145ea528f2ea423d",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/controlled/manifest.parquet": "52363914acd63647a6fb51c31ed59d3a0828371f71817df8eb670c6730a76c7e",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/benchmark/benchmark.json": "bed35d2bed0f8a591db9b10bf80248c8c8551243aec721a142efcd977c7aad93",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/point_metrics.csv": "12c056aa64258fc8c0a0a4c282d66d5cb33decaffc8d54dd0073f0a3a292c040",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/runtime_diagnostics.csv": "568be3ab37a91336413b658188c71af4b14e1ada260986a43abb4b0a804f6bd0",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/point_results.parquet": "6ec713523f8bc414ed21e9fb3f1c4d57681cc0636794f1f58b959316dc863f5e",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/report_complete.json": "bff8740d55af5166fc7f70b632d9cc11e09becb07450673f75a550062dee5df9",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/selection.json": "4e68a59a16ba50708846df25e1a5d69945735c0cc8149a13d5d3ca0b6fcbaf8f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/benchmark/manifest.parquet": "ad3186f11b56369b9d5385fb42e53c990fbe1121ec08418c1a898190bba5fb63",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/controlled/manifest.parquet": "e6b0859acb6321fcd9fff4d7cf6be75305717883b5749ac2d14eba643f21a6e4",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/benchmark/benchmark.json": "f9e400afd1d7b5105051ff0d58bfd843613924bbc184bc8cad3001c0f5a0856c",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/point_metrics.csv": "085f9ba1be461f69a10589fe5b26524b9446802f638cb7ab24df88d58270b3b6",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/runtime_diagnostics.csv": "08fce9ed18b613db734c443dbbc6072dfd0eddeb43e332059bbc7824e1611580",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/point_results.parquet": "44b7a3af25969595760c90606c2321350dd95b3f4bf47bfffc7e525db0988784",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/report_complete.json": "1ca2059a15cc376127fbf3ed0e82d43845644cd66e0cba96a7317c1e9665f835",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/selection.json": "06eceeb3a3393143811ba540b1b3f0220a8ed297990c7ef0a2b105e70e592978",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/benchmark/manifest.parquet": "f4c4045d512d53bfb1b4e4b4facaaf27c54c8e7765b6afdb18485c55e0cfb723",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/controlled/manifest.parquet": "f81a296023342247de9f6929ae72a6ce4f5418cdd32e6e4869a5c41fdbd16f9f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/benchmark/benchmark.json": "ad3bbeb4b678023b10196d8022b15f7c37640979c6abf2f11ce547fea8110cbf",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/point_metrics.csv": "4036ef90f253fb2e6b668691b37cbbd357080cb04917b15df29d12a897db14a8",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/runtime_diagnostics.csv": "fa9b5f239a58ddbc9fdb21fd5207066bb6c3f75330cbe64404ec47a1810beb12",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/point_results.parquet": "e883b96ee63706b82c1ff4a83a02361c0de6d45e62a0975908be7586090e5ab3",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/report_complete.json": "779d7da74d07a4af937998ba5a0f269a0be552e5389c6c84538895f08bc2b70e",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/selection.json": "71197924f07a66594449a0d5eac89563dcd9528425352b9eed8fd7dd6d73fdd4",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/config.json": "eb48ceb863731e1dc7dd3f754622190e80d992256ef3124fb90a441aec91459b"
+  },
+  "derived_tables": {
+    "benchmark": {
+      "rows": 3,
+      "sha256": "27c696b194c883e0ed83c58fc950c4da0afbe98113009fa0a39d6d20dd8983c5"
+    },
+    "point": {
+      "rows": 390,
+      "sha256": "3e2965308a9d63859fdccd0a49066939abd34a0c88e73f1f1bcec15845526f85"
+    },
+    "runtime": {
+      "rows": 30,
+      "sha256": "fb7710e0060453479a9312ce1edbe5ccc60f9ca24d78157fb7696db2337b7d63"
+    }
+  },
+  "prior_test_exposure": true
+}

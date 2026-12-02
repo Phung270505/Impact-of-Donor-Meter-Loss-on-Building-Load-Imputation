@@ -1,0 +1,250 @@
+{
+  "best_fixed": "xgboost",
+  "internal_energy_errors": {
+    "linear": 0.20198486451999895,
+    "seasonal": 0.7096119235250176,
+    "seasonal_blend": 0.20198486451999895,
+    "ridge": 0.20198486451999895,
+    "xgboost": 0.198760617274056,
+    "kalman": 0.26569345068533806,
+    "softimpute": 0.2658100261349435,
+    "extratrees": 0.2596111757746117,
+    "saits": 0.2920626438131469,
+    "brits": 0.2278620344176999
+  },
+  "internal_power_errors": {
+    "linear": 0.2422301093186201,
+    "seasonal": 0.7369738793272554,
+    "seasonal_blend": 0.2422301093186201,
+    "ridge": 0.2422301093186201,
+    "xgboost": 0.23599487097061553,
+    "kalman": 0.32821934699790245,
+    "softimpute": 0.30155770097474716,
+    "extratrees": 0.2927631089608634,
+    "saits": 0.3387534449585048,
+    "brits": 0.264831634358554
+  },
+  "best_fixed_energy": "xgboost",
+  "best_fixed_power": "xgboost",
+  "tuned_parameters": {
+    "linear": {},
+    "seasonal": {},
+    "seasonal_blend": {},
+    "ridge": {
+      "alpha": 0.1
+    },
+    "xgboost": {
+      "depth": 5,
+      "trees": 200
+    },
+    "kalman": {
+      "level": "local level",
+      "noise_ratio": 0.01
+    },
+    "softimpute": {
+      "shrinkage": 0.01
+    },
+    "extratrees": {
+      "trees": 200,
+      "min_leaf": 2
+    },
+    "saits": {
+      "normalization": "observed_context",
+      "pilot_trials": [
+        [
+          0.9185817446805107,
+          "train_standard"
+        ],
+        [
+          0.4741504130706781,
+          "observed_context"
+        ]
+      ]
+    },
+    "brits": {
+      "normalization": "observed_context",
+      "pilot_trials": [
+        [
+          0.912695239881634,
+          "train_standard"
+        ],
+        [
+          0.4749393664244893,
+          "observed_context"
+        ]
+      ]
+    }
+  },
+  "point_tuning_metric": "power",
+  "criterion": "Independent donor_imputation tuning, early stopping and backbone selection by power validation error; seed averaging",
+  "execution_owner": "donor_imputation",
+  "matrix": [
+    [
+      "linear",
+      null,
+      "linear_det_trial0.joblib"
+    ],
+    [
+      "seasonal",
+      null,
+      "seasonal_det_trial0.joblib"
+    ],
+    [
+      "seasonal_blend",
+      null,
+      "seasonal_blend_det_trial0.joblib"
+    ],
+    [
+      "ridge",
+      11,
+      "ridge_11_trial0.joblib"
+    ],
+    [
+      "ridge",
+      22,
+      "ridge_22.joblib"
+    ],
+    [
+      "ridge",
+      33,
+      "ridge_33.joblib"
+    ],
+    [
+      "xgboost",
+      11,
+      "xgboost_11_trial2.joblib"
+    ],
+    [
+      "xgboost",
+      22,
+      "xgboost_22.joblib"
+    ],
+    [
+      "xgboost",
+      33,
+      "xgboost_33.joblib"
+    ],
+    [
+      "kalman",
+      null,
+      "kalman_det_trial1.joblib"
+    ],
+    [
+      "softimpute",
+      null,
+      "softimpute_det_trial0.joblib"
+    ],
+    [
+      "extratrees",
+      11,
+      "extratrees_11_trial0.joblib"
+    ],
+    [
+      "extratrees",
+      22,
+      "extratrees_22.joblib"
+    ],
+    [
+      "extratrees",
+      33,
+      "extratrees_33.joblib"
+    ],
+    [
+      "saits",
+      11,
+      "saits_11.joblib"
+    ],
+    [
+      "saits",
+      22,
+      "saits_22.joblib"
+    ],
+    [
+      "saits",
+      33,
+      "saits_33.joblib"
+    ],
+    [
+      "brits",
+      11,
+      "brits_11.joblib"
+    ],
+    [
+      "brits",
+      22,
+      "brits_22.joblib"
+    ],
+    [
+      "brits",
+      33,
+      "brits_33.joblib"
+    ]
+  ],
+  "model_registry": {
+    "linear": {
+      "kind": "temporal",
+      "stochastic": false,
+      "uses_support": false,
+      "univariate": true
+    },
+    "seasonal": {
+      "kind": "temporal",
+      "stochastic": false,
+      "uses_support": false,
+      "univariate": true
+    },
+    "seasonal_blend": {
+      "kind": "temporal",
+      "stochastic": false,
+      "uses_support": false,
+      "univariate": true
+    },
+    "ridge": {
+      "kind": "regression",
+      "stochastic": true,
+      "uses_support": true,
+      "univariate": false
+    },
+    "xgboost": {
+      "kind": "regression",
+      "stochastic": true,
+      "uses_support": true,
+      "univariate": false
+    },
+    "kalman": {
+      "kind": "state_space",
+      "stochastic": false,
+      "uses_support": false,
+      "univariate": true
+    },
+    "softimpute": {
+      "kind": "low_rank",
+      "stochastic": false,
+      "uses_support": false,
+      "univariate": false
+    },
+    "extratrees": {
+      "kind": "regression",
+      "stochastic": true,
+      "uses_support": true,
+      "univariate": false
+    },
+    "saits": {
+      "kind": "neural",
+      "stochastic": true,
+      "uses_support": false,
+      "univariate": false
+    },
+    "brits": {
+      "kind": "neural",
+      "stochastic": true,
+      "uses_support": false,
+      "univariate": false
+    }
+  },
+  "calibrated_point_models": [],
+  "primary_point_model": "xgboost",
+  "primary_track": "controlled",
+  "primary_method": "sensitivity_cqr",
+  "research_status": "independent_final_rerun"
+}

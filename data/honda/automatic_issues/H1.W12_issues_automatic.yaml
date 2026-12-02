@@ -1,0 +1,4171 @@
+H1.W12.V@lasting_leap@1608592140:
+  applied_corrections: []
+  comment: lasting_leap, 26520.85h from 2020-12-21T23:09:00Z to 2024-01-01T00:00:00Z
+  correction: normalize_leap
+  correction_params:
+    measurements:
+    - V
+    start_offset: -392700
+  details: {}
+  reason: lasting_leap
+  reference: H1.W12.V
+  time_end: 1704067200
+  time_start: 1608592140
+H1.W12@gap@1519917960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-01T15:26:00Z to 2018-03-01T15:56:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1519919760
+  time_start: 1519917960
+H1.W12@gap@1519981800:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-02T09:10:00Z to 2018-03-02T09:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1519983660
+  time_start: 1519981800
+H1.W12@gap@1520150520:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-04T08:02:00Z to 2018-03-04T08:32:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520152320
+  time_start: 1520150520
+H1.W12@gap@1520285520:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-05T21:32:00Z to 2018-03-05T22:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520287320
+  time_start: 1520285520
+H1.W12@gap@1520287920:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-05T22:12:00Z to 2018-03-05T22:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520289720
+  time_start: 1520287920
+H1.W12@gap@1520290320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-05T22:52:00Z to 2018-03-05T23:22:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520292120
+  time_start: 1520290320
+H1.W12@gap@1520295180:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T00:13:00Z to 2018-03-06T00:43:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520296980
+  time_start: 1520295180
+H1.W12@gap@1520298180:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T01:03:00Z to 2018-03-06T01:33:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520299980
+  time_start: 1520298180
+H1.W12@gap@1520301180:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T01:53:00Z to 2018-03-06T02:23:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520302980
+  time_start: 1520301180
+H1.W12@gap@1520352420:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T16:07:00Z to 2018-03-06T16:37:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520354220
+  time_start: 1520352420
+H1.W12@gap@1520366280:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T19:58:00Z to 2018-03-06T20:28:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520368080
+  time_start: 1520366280
+H1.W12@gap@1520374740:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-06T22:19:00Z to 2018-03-06T22:49:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520376540
+  time_start: 1520374740
+H1.W12@gap@1520389140:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-07T02:19:00Z to 2018-03-07T02:50:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520391000
+  time_start: 1520389140
+H1.W12@gap@1520392800:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-07T03:20:00Z to 2018-03-07T03:50:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520394600
+  time_start: 1520392800
+H1.W12@gap@1520470500:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-08T00:55:00Z to 2018-03-08T01:35:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520472900
+  time_start: 1520470500
+H1.W12@gap@1520508480:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-08T11:28:00Z to 2018-03-08T11:58:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520510280
+  time_start: 1520508480
+H1.W12@gap@1520550060:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-08T23:01:00Z to 2018-03-08T23:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520552460
+  time_start: 1520550060
+H1.W12@gap@1520576580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-09T06:23:00Z to 2018-03-09T06:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520578380
+  time_start: 1520576580
+H1.W12@gap@1520594640:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-09T11:24:00Z to 2018-03-09T11:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520596500
+  time_start: 1520594640
+H1.W12@gap@1520606700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-09T14:45:00Z to 2018-03-09T15:15:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520608500
+  time_start: 1520606700
+H1.W12@gap@1520612700:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-09T16:25:00Z to 2018-03-09T16:56:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520614560
+  time_start: 1520612700
+H1.W12@gap@1520646480:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-10T01:48:00Z to 2018-03-10T02:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520648280
+  time_start: 1520646480
+H1.W12@gap@1520652480:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-10T03:28:00Z to 2018-03-10T04:08:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520654880
+  time_start: 1520652480
+H1.W12@gap@1520661540:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-10T05:59:00Z to 2018-03-10T06:39:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520663940
+  time_start: 1520661540
+H1.W12@gap@1520741100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-11T04:05:00Z to 2018-03-11T04:35:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520742900
+  time_start: 1520741100
+H1.W12@gap@1520742900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-11T04:35:00Z to 2018-03-11T05:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520744700
+  time_start: 1520742900
+H1.W12@gap@1520751360:
+  applied_corrections: []
+  comment: gap, 0.833h from 2018-03-11T06:56:00Z to 2018-03-11T07:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520754360
+  time_start: 1520751360
+H1.W12@gap@1520800740:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-11T20:39:00Z to 2018-03-11T21:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520802540
+  time_start: 1520800740
+H1.W12@gap@1520814000:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-12T00:20:00Z to 2018-03-12T00:50:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520815800
+  time_start: 1520814000
+H1.W12@gap@1520821200:
+  applied_corrections: []
+  comment: gap, 0.85h from 2018-03-12T02:20:00Z to 2018-03-12T03:11:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520824260
+  time_start: 1520821200
+H1.W12@gap@1520824260:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-12T03:11:00Z to 2018-03-12T03:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520826060
+  time_start: 1520824260
+H1.W12@gap@1520835660:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-03-12T06:21:00Z to 2018-03-12T07:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520838120
+  time_start: 1520835660
+H1.W12@gap@1520842920:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-12T08:22:00Z to 2018-03-12T09:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520845320
+  time_start: 1520842920
+H1.W12@gap@1520846520:
+  applied_corrections: []
+  comment: gap, 0.85h from 2018-03-12T09:22:00Z to 2018-03-12T10:13:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520849580
+  time_start: 1520846520
+H1.W12@gap@1520862180:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-12T13:43:00Z to 2018-03-12T14:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520864040
+  time_start: 1520862180
+H1.W12@gap@1520898960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-12T23:56:00Z to 2018-03-13T00:26:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520900760
+  time_start: 1520898960
+H1.W12@gap@1520912820:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-13T03:47:00Z to 2018-03-13T04:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520914620
+  time_start: 1520912820
+H1.W12@gap@1520929680:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-03-13T08:28:00Z to 2018-03-13T09:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520932140
+  time_start: 1520929680
+H1.W12@gap@1520957460:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-13T16:11:00Z to 2018-03-13T16:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520959260
+  time_start: 1520957460
+H1.W12@gap@1520964720:
+  applied_corrections: []
+  comment: gap, 0.65h from 2018-03-13T18:12:00Z to 2018-03-13T18:51:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520967060
+  time_start: 1520964720
+H1.W12@gap@1520991180:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-14T01:33:00Z to 2018-03-14T02:13:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520993580
+  time_start: 1520991180
+H1.W12@gap@1520993580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-14T02:13:00Z to 2018-03-14T02:43:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1520995380
+  time_start: 1520993580
+H1.W12@gap@1521033360:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-14T13:16:00Z to 2018-03-14T13:56:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521035760
+  time_start: 1521033360
+H1.W12@gap@1521036960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-14T14:16:00Z to 2018-03-14T14:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521038760
+  time_start: 1521036960
+H1.W12@gap@1521042360:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-14T15:46:00Z to 2018-03-14T16:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521044220
+  time_start: 1521042360
+H1.W12@gap@1521049620:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-03-14T17:47:00Z to 2018-03-14T18:28:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521052080
+  time_start: 1521049620
+H1.W12@gap@1521124920:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-03-15T14:42:00Z to 2018-03-15T15:22:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521127320
+  time_start: 1521124920
+H1.W12@gap@1521153840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-15T22:44:00Z to 2018-03-15T23:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521155640
+  time_start: 1521153840
+H1.W12@gap@1521162300:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-16T01:05:00Z to 2018-03-16T01:35:01Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521164101
+  time_start: 1521162300
+H1.W12@gap@1521165900:
+  applied_corrections: []
+  comment: gap, 1.333h from 2018-03-16T02:05:00Z to 2018-03-16T03:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521170700
+  time_start: 1521165900
+H1.W12@gap@1521178560:
+  applied_corrections: []
+  comment: gap, 0.833h from 2018-03-16T05:36:00Z to 2018-03-16T06:26:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521181560
+  time_start: 1521178560
+H1.W12@gap@1521233400:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-16T20:50:00Z to 2018-03-16T21:20:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521235200
+  time_start: 1521233400
+H1.W12@gap@1521449040:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-19T08:44:00Z to 2018-03-19T09:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521450840
+  time_start: 1521449040
+H1.W12@gap@1521535140:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-03-20T08:39:00Z to 2018-03-20T09:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521537000
+  time_start: 1521535140
+H1.W12@gap@1521550800:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-03-20T13:00:00Z to 2018-03-20T13:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521553260
+  time_start: 1521550800
+H1.W12@gap@1521557460:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-20T14:51:00Z to 2018-03-20T15:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521559260
+  time_start: 1521557460
+H1.W12@gap@1521565320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-20T17:02:00Z to 2018-03-20T17:32:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521567120
+  time_start: 1521565320
+H1.W12@gap@1521567720:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-20T17:42:00Z to 2018-03-20T18:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521569520
+  time_start: 1521567720
+H1.W12@gap@1521600840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-03-21T02:54:00Z to 2018-03-21T03:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521602640
+  time_start: 1521600840
+H1.W12@gap@1521622500:
+  applied_corrections: []
+  comment: gap, 0.833h from 2018-03-21T08:55:00Z to 2018-03-21T09:45:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1521625500
+  time_start: 1521622500
+H1.W12@gap@1523993100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-04-17T19:25:00Z to 2018-04-17T19:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1523994900
+  time_start: 1523993100
+H1.W12@gap@1525943820:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-05-10T09:17:00Z to 2018-05-10T09:57:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1525946220
+  time_start: 1525943820
+H1.W12@gap@1525965540:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-10T15:19:00Z to 2018-05-10T15:49:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1525967340
+  time_start: 1525965540
+H1.W12@gap@1526183640:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-13T03:54:00Z to 2018-05-13T04:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1526185440
+  time_start: 1526183640
+H1.W12@gap@1526287860:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-14T08:51:00Z to 2018-05-14T09:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1526289660
+  time_start: 1526287860
+H1.W12@gap@1526453580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-16T06:53:00Z to 2018-05-16T07:23:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1526455380
+  time_start: 1526453580
+H1.W12@gap@1526947620:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-22T00:07:00Z to 2018-05-22T00:37:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1526949420
+  time_start: 1526947620
+H1.W12@gap@1527737640:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-05-31T03:34:00Z to 2018-05-31T04:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527739500
+  time_start: 1527737640
+H1.W12@gap@1527740700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-31T04:25:00Z to 2018-05-31T04:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527742500
+  time_start: 1527740700
+H1.W12@gap@1527742500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-31T04:55:00Z to 2018-05-31T05:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527744300
+  time_start: 1527742500
+H1.W12@gap@1527749760:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-05-31T06:56:00Z to 2018-05-31T07:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527752160
+  time_start: 1527749760
+H1.W12@gap@1527795540:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-05-31T19:39:00Z to 2018-05-31T20:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527797340
+  time_start: 1527795540
+H1.W12@gap@1527826260:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-01T04:11:00Z to 2018-06-01T04:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527828060
+  time_start: 1527826260
+H1.W12@gap@1527837720:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-01T07:22:00Z to 2018-06-01T07:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527839520
+  time_start: 1527837720
+H1.W12@gap@1527843120:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-01T08:52:00Z to 2018-06-01T09:23:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527844980
+  time_start: 1527843120
+H1.W12@gap@1527875040:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-01T17:44:00Z to 2018-06-01T18:15:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527876900
+  time_start: 1527875040
+H1.W12@gap@1527906420:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-02T02:27:00Z to 2018-06-02T02:57:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1527908220
+  time_start: 1527906420
+H1.W12@gap@1528156440:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-04T23:54:00Z to 2018-06-05T00:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528158240
+  time_start: 1528156440
+H1.W12@gap@1528173300:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-05T04:35:00Z to 2018-06-05T05:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528175100
+  time_start: 1528173300
+H1.W12@gap@1528176900:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-05T05:35:00Z to 2018-06-05T06:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528178760
+  time_start: 1528176900
+H1.W12@gap@1528178760:
+  applied_corrections: []
+  comment: gap, 1.0h from 2018-06-05T06:06:00Z to 2018-06-05T07:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528182360
+  time_start: 1528178760
+H1.W12@gap@1528182360:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-05T07:06:00Z to 2018-06-05T07:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528184160
+  time_start: 1528182360
+H1.W12@gap@1528199220:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-05T11:47:00Z to 2018-06-05T12:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528201020
+  time_start: 1528199220
+H1.W12@gap@1528250460:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-06T02:01:00Z to 2018-06-06T02:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528252860
+  time_start: 1528250460
+H1.W12@gap@1528266120:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-06T06:22:00Z to 2018-06-06T06:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528267920
+  time_start: 1528266120
+H1.W12@gap@1528268520:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-06T07:02:00Z to 2018-06-06T07:33:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528270380
+  time_start: 1528268520
+H1.W12@gap@1528313100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-06T19:25:00Z to 2018-06-06T19:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528314900
+  time_start: 1528313100
+H1.W12@gap@1528316700:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-06T20:25:00Z to 2018-06-06T21:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528319100
+  time_start: 1528316700
+H1.W12@gap@1528326960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-06T23:16:00Z to 2018-06-06T23:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528328760
+  time_start: 1528326960
+H1.W12@gap@1528344480:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-07T04:08:00Z to 2018-06-07T04:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528346880
+  time_start: 1528344480
+H1.W12@gap@1528348680:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-07T05:18:00Z to 2018-06-07T05:58:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528351080
+  time_start: 1528348680
+H1.W12@gap@1528352280:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-07T06:18:00Z to 2018-06-07T06:58:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528354680
+  time_start: 1528352280
+H1.W12@gap@1528407120:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-07T21:32:00Z to 2018-06-07T22:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528408920
+  time_start: 1528407120
+H1.W12@gap@1528410720:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-07T22:32:00Z to 2018-06-07T23:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528413120
+  time_start: 1528410720
+H1.W12@gap@1528416720:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-08T00:12:00Z to 2018-06-08T00:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528418520
+  time_start: 1528416720
+H1.W12@gap@1528431180:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-08T04:13:00Z to 2018-06-08T04:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528433580
+  time_start: 1528431180
+H1.W12@gap@1528478820:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-08T17:27:00Z to 2018-06-08T17:57:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528480620
+  time_start: 1528478820
+H1.W12@gap@1528489680:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-08T20:28:00Z to 2018-06-08T20:58:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528491480
+  time_start: 1528489680
+H1.W12@gap@1528567380:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-09T18:03:00Z to 2018-06-09T18:34:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528569240
+  time_start: 1528567380
+H1.W12@gap@1528575840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-09T20:24:00Z to 2018-06-09T20:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528577640
+  time_start: 1528575840
+H1.W12@gap@1528581900:
+  applied_corrections: []
+  comment: gap, 0.833h from 2018-06-09T22:05:00Z to 2018-06-09T22:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528584900
+  time_start: 1528581900
+H1.W12@gap@1528585500:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-09T23:05:00Z to 2018-06-09T23:45:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528587900
+  time_start: 1528585500
+H1.W12@gap@1528591500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-10T00:45:00Z to 2018-06-10T01:15:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528593300
+  time_start: 1528591500
+H1.W12@gap@1528607160:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-10T05:06:00Z to 2018-06-10T05:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528608960
+  time_start: 1528607160
+H1.W12@gap@1528672860:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-06-10T23:21:00Z to 2018-06-11T00:01:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528675260
+  time_start: 1528672860
+H1.W12@gap@1528690920:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-11T04:22:00Z to 2018-06-11T04:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528692720
+  time_start: 1528690920
+H1.W12@gap@1528743960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-11T19:06:00Z to 2018-06-11T19:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1528745760
+  time_start: 1528743960
+H1.W12@gap@1530182280:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-28T10:38:00Z to 2018-06-28T11:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530184140
+  time_start: 1530182280
+H1.W12@gap@1530225660:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-28T22:41:00Z to 2018-06-28T23:11:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530227460
+  time_start: 1530225660
+H1.W12@gap@1530232320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-29T00:32:00Z to 2018-06-29T01:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530234120
+  time_start: 1530232320
+H1.W12@gap@1530244980:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-06-29T04:03:00Z to 2018-06-29T04:33:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530246780
+  time_start: 1530244980
+H1.W12@gap@1530340800:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-06-30T06:40:00Z to 2018-06-30T07:11:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530342660
+  time_start: 1530340800
+H1.W12@gap@1530664980:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-04T00:43:00Z to 2018-07-04T01:13:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530666780
+  time_start: 1530664980
+H1.W12@gap@1530859560:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-06T06:46:00Z to 2018-07-06T07:16:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530861360
+  time_start: 1530859560
+H1.W12@gap@1530992760:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-07T19:46:00Z to 2018-07-07T20:16:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1530994560
+  time_start: 1530992760
+H1.W12@gap@1531116840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-09T06:14:00Z to 2018-07-09T06:44:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531118640
+  time_start: 1531116840
+H1.W12@gap@1531358460:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-12T01:21:00Z to 2018-07-12T01:51:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531360260
+  time_start: 1531358460
+H1.W12@gap@1531453620:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-07-13T03:47:00Z to 2018-07-13T04:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531455480
+  time_start: 1531453620
+H1.W12@gap@1531719360:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-16T05:36:00Z to 2018-07-16T06:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531721160
+  time_start: 1531719360
+H1.W12@gap@1531721160:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-16T06:06:00Z to 2018-07-16T06:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531722960
+  time_start: 1531721160
+H1.W12@gap@1531732620:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-16T09:17:00Z to 2018-07-16T09:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531734420
+  time_start: 1531732620
+H1.W12@gap@1531780860:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-16T22:41:00Z to 2018-07-16T23:11:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531782660
+  time_start: 1531780860
+H1.W12@gap@1531876080:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-18T01:08:00Z to 2018-07-18T01:38:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531877880
+  time_start: 1531876080
+H1.W12@gap@1531936260:
+  applied_corrections: []
+  comment: gap, 0.85h from 2018-07-18T17:51:00Z to 2018-07-18T18:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1531939320
+  time_start: 1531936260
+H1.W12@gap@1531999560:
+  applied_corrections: []
+  comment: gap, 27.5h from 2018-07-19T11:26:00Z to 2018-07-20T14:56:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532098560
+  time_start: 1531999560
+H1.W12@gap@1532173080:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-21T11:38:00Z to 2018-07-21T12:08:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532174880
+  time_start: 1532173080
+H1.W12@gap@1532214060:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-21T23:01:00Z to 2018-07-21T23:31:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532215860
+  time_start: 1532214060
+H1.W12@gap@1532240580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-22T06:23:00Z to 2018-07-22T06:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532242380
+  time_start: 1532240580
+H1.W12@gap@1532467740:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-24T21:29:00Z to 2018-07-24T21:59:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532469540
+  time_start: 1532467740
+H1.W12@gap@1532487000:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-25T02:50:00Z to 2018-07-25T03:20:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532488800
+  time_start: 1532487000
+H1.W12@gap@1532491800:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-25T04:10:00Z to 2018-07-25T04:40:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532493600
+  time_start: 1532491800
+H1.W12@gap@1532494800:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-07-25T05:00:00Z to 2018-07-25T05:31:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532496660
+  time_start: 1532494800
+H1.W12@gap@1532499660:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-07-25T06:21:00Z to 2018-07-25T06:51:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532501460
+  time_start: 1532499660
+H1.W12@gap@1532665860:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-07-27T04:31:00Z to 2018-07-27T05:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1532667720
+  time_start: 1532665860
+H1.W12@gap@1533143160:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-01T17:06:00Z to 2018-08-01T17:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533145560
+  time_start: 1533143160
+H1.W12@gap@1533163080:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-01T22:38:00Z to 2018-08-01T23:08:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533164880
+  time_start: 1533163080
+H1.W12@gap@1533166680:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-01T23:38:00Z to 2018-08-02T00:08:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533168480
+  time_start: 1533166680
+H1.W12@gap@1533192540:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-02T06:49:00Z to 2018-08-02T07:19:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533194340
+  time_start: 1533192540
+H1.W12@gap@1533194340:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-02T07:19:00Z to 2018-08-02T07:59:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533196740
+  time_start: 1533194340
+H1.W12@gap@1533233520:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-02T18:12:00Z to 2018-08-02T18:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533235920
+  time_start: 1533233520
+H1.W12@gap@1533273900:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-03T05:25:00Z to 2018-08-03T06:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533276300
+  time_start: 1533273900
+H1.W12@gap@1533276900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-03T06:15:00Z to 2018-08-03T06:45:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533278700
+  time_start: 1533276900
+H1.W12@gap@1533318480:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-03T17:48:00Z to 2018-08-03T18:28:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533320880
+  time_start: 1533318480
+H1.W12@gap@1533335340:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-03T22:29:00Z to 2018-08-03T23:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533337740
+  time_start: 1533335340
+H1.W12@gap@1533352200:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-04T03:10:00Z to 2018-08-04T03:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533354060
+  time_start: 1533352200
+H1.W12@gap@1533358260:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-04T04:51:00Z to 2018-08-04T05:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533360060
+  time_start: 1533358260
+H1.W12@gap@1533360060:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-04T05:21:00Z to 2018-08-04T06:01:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533362460
+  time_start: 1533360060
+H1.W12@gap@1533404040:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-04T17:34:00Z to 2018-08-04T18:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533405900
+  time_start: 1533404040
+H1.W12@gap@1533405900:
+  applied_corrections: []
+  comment: gap, 0.65h from 2018-08-04T18:05:00Z to 2018-08-04T18:44:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533408240
+  time_start: 1533405900
+H1.W12@gap@1533418560:
+  applied_corrections: []
+  comment: gap, 1.167h from 2018-08-04T21:36:00Z to 2018-08-04T22:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533422760
+  time_start: 1533418560
+H1.W12@gap@1533426960:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-04T23:56:00Z to 2018-08-05T00:26:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533428760
+  time_start: 1533426960
+H1.W12@gap@1533431160:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-08-05T01:06:00Z to 2018-08-05T01:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533433620
+  time_start: 1533431160
+H1.W12@gap@1533448020:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-05T05:47:00Z to 2018-08-05T06:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533449820
+  time_start: 1533448020
+H1.W12@gap@1533461280:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-05T09:28:00Z to 2018-08-05T09:59:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533463140
+  time_start: 1533461280
+H1.W12@gap@1533469740:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-05T11:49:00Z to 2018-08-05T12:19:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533471540
+  time_start: 1533469740
+H1.W12@gap@1533507060:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-05T22:11:00Z to 2018-08-05T22:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533508860
+  time_start: 1533507060
+H1.W12@gap@1533530580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-06T04:43:00Z to 2018-08-06T05:13:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533532380
+  time_start: 1533530580
+H1.W12@gap@1533539640:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-06T07:14:00Z to 2018-08-06T07:44:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533541440
+  time_start: 1533539640
+H1.W12@gap@1533586020:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-06T20:07:00Z to 2018-08-06T20:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533588420
+  time_start: 1533586020
+H1.W12@gap@1533592020:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-06T21:47:00Z to 2018-08-06T22:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533593820
+  time_start: 1533592020
+H1.W12@gap@1533617340:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-07T04:49:00Z to 2018-08-07T05:29:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533619740
+  time_start: 1533617340
+H1.W12@gap@1533622800:
+  applied_corrections: []
+  comment: gap, 1.0h from 2018-08-07T06:20:00Z to 2018-08-07T07:20:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533626400
+  time_start: 1533622800
+H1.W12@gap@1533666780:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-07T18:33:00Z to 2018-08-07T19:03:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533668580
+  time_start: 1533666780
+H1.W12@gap@1533669180:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-07T19:13:00Z to 2018-08-07T19:44:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533671040
+  time_start: 1533669180
+H1.W12@gap@1533699300:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-08T03:35:00Z to 2018-08-08T04:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533701160
+  time_start: 1533699300
+H1.W12@gap@1533751740:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-08T18:09:00Z to 2018-08-08T18:49:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533754140
+  time_start: 1533751740
+H1.W12@gap@1533762000:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-08T21:00:00Z to 2018-08-08T21:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533763800
+  time_start: 1533762000
+H1.W12@gap@1533771600:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-08T23:40:00Z to 2018-08-09T00:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533773400
+  time_start: 1533771600
+H1.W12@gap@1533848100:
+  applied_corrections: []
+  comment: gap, 0.85h from 2018-08-09T20:55:00Z to 2018-08-09T21:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533851160
+  time_start: 1533848100
+H1.W12@gap@1533866220:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-10T01:57:00Z to 2018-08-10T02:27:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533868020
+  time_start: 1533866220
+H1.W12@gap@1533883080:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-10T06:38:00Z to 2018-08-10T07:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533885480
+  time_start: 1533883080
+H1.W12@gap@1533922860:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-10T17:41:00Z to 2018-08-10T18:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533925260
+  time_start: 1533922860
+H1.W12@gap@1533978240:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-11T09:04:00Z to 2018-08-11T09:35:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1533980100
+  time_start: 1533978240
+H1.W12@gap@1534279440:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-14T20:44:00Z to 2018-08-14T21:15:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1534281300
+  time_start: 1534279440
+H1.W12@gap@1534977840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-22T22:44:00Z to 2018-08-22T23:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1534979640
+  time_start: 1534977840
+H1.W12@gap@1534996500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-23T03:55:00Z to 2018-08-23T04:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1534998300
+  time_start: 1534996500
+H1.W12@gap@1535004360:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-23T06:06:00Z to 2018-08-23T06:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535006160
+  time_start: 1535004360
+H1.W12@gap@1535083260:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-24T04:01:00Z to 2018-08-24T04:31:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535085060
+  time_start: 1535083260
+H1.W12@gap@1535093460:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-08-24T06:51:00Z to 2018-08-24T07:22:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535095320
+  time_start: 1535093460
+H1.W12@gap@1535095320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-24T07:22:00Z to 2018-08-24T07:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535097120
+  time_start: 1535095320
+H1.W12@gap@1535101320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-24T09:02:00Z to 2018-08-24T09:32:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535103120
+  time_start: 1535101320
+H1.W12@gap@1535115780:
+  applied_corrections: []
+  comment: gap, 0.667h from 2018-08-24T13:03:00Z to 2018-08-24T13:43:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535118180
+  time_start: 1535115780
+H1.W12@gap@1535161620:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-25T01:47:00Z to 2018-08-25T02:17:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535163420
+  time_start: 1535161620
+H1.W12@gap@1535614740:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-30T07:39:00Z to 2018-08-30T08:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535616540
+  time_start: 1535614740
+H1.W12@gap@1535626200:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-08-30T10:50:00Z to 2018-08-30T11:20:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535628000
+  time_start: 1535626200
+H1.W12@gap@1535945520:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-09-03T03:32:00Z to 2018-09-03T04:02:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1535947320
+  time_start: 1535945520
+H1.W12@gap@1536053400:
+  applied_corrections: []
+  comment: gap, 0.517h from 2018-09-04T09:30:00Z to 2018-09-04T10:01:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1536055260
+  time_start: 1536053400
+H1.W12@gap@1536092580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-09-04T20:23:00Z to 2018-09-04T20:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1536094380
+  time_start: 1536092580
+H1.W12@gap@1537326660:
+  applied_corrections: []
+  comment: gap, 0.5h from 2018-09-19T03:11:00Z to 2018-09-19T03:41:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1537328460
+  time_start: 1537326660
+H1.W12@gap@1537427280:
+  applied_corrections: []
+  comment: gap, 0.683h from 2018-09-20T07:08:00Z to 2018-09-20T07:49:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1537429740
+  time_start: 1537427280
+H1.W12@gap@1540916040:
+  applied_corrections: []
+  comment: gap, 46.42h from 2018-10-30T16:14:00Z to 2018-11-01T14:39:12Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1541083152
+  time_start: 1540916040
+H1.W12@gap@1541783520:
+  applied_corrections: []
+  comment: gap, 0.917h from 2018-11-09T17:12:00Z to 2018-11-09T18:07:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1541786820
+  time_start: 1541783520
+H1.W12@gap@1553766000:
+  applied_corrections: []
+  comment: gap, 0.5h from 2019-03-28T09:40:00Z to 2019-03-28T10:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1553767800
+  time_start: 1553766000
+H1.W12@gap@1555629240:
+  applied_corrections: []
+  comment: gap, 0.5h from 2019-04-18T23:14:00Z to 2019-04-18T23:44:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1555631040
+  time_start: 1555629240
+H1.W12@gap@1557908460:
+  applied_corrections: []
+  comment: gap, 3.283h from 2019-05-15T08:21:00Z to 2019-05-15T11:38:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1557920280
+  time_start: 1557908460
+H1.W12@gap@1558630980:
+  applied_corrections: []
+  comment: gap, 0.5h from 2019-05-23T17:03:00Z to 2019-05-23T17:33:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1558632780
+  time_start: 1558630980
+H1.W12@gap@1559444580:
+  applied_corrections: []
+  comment: gap, 0.5h from 2019-06-02T03:03:00Z to 2019-06-02T03:33:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1559446380
+  time_start: 1559444580
+H1.W12@gap@1559527620:
+  applied_corrections: []
+  comment: gap, 0.5h from 2019-06-03T02:07:00Z to 2019-06-03T02:37:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1559529420
+  time_start: 1559527620
+H1.W12@gap@1560971700:
+  applied_corrections: []
+  comment: gap, 0.633h from 2019-06-19T19:15:00Z to 2019-06-19T19:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1560973980
+  time_start: 1560971700
+H1.W12@gap@1561008480:
+  applied_corrections: []
+  comment: gap, 0.617h from 2019-06-20T05:28:00Z to 2019-06-20T06:05:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1561010700
+  time_start: 1561008480
+H1.W12@gap@1561522140:
+  applied_corrections: []
+  comment: gap, 0.633h from 2019-06-26T04:09:00Z to 2019-06-26T04:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1561524420
+  time_start: 1561522140
+H1.W12@gap@1562258100:
+  applied_corrections: []
+  comment: gap, 0.8h from 2019-07-04T16:35:00Z to 2019-07-04T17:23:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1562260980
+  time_start: 1562258100
+H1.W12@gap@1562389380:
+  applied_corrections: []
+  comment: gap, 0.733h from 2019-07-06T05:03:00Z to 2019-07-06T05:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1562392020
+  time_start: 1562389380
+H1.W12@gap@1562475480:
+  applied_corrections: []
+  comment: gap, 0.617h from 2019-07-07T04:58:00Z to 2019-07-07T05:35:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1562477700
+  time_start: 1562475480
+H1.W12@gap@1564020600:
+  applied_corrections: []
+  comment: gap, 1.1h from 2019-07-25T02:10:00Z to 2019-07-25T03:16:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564024560
+  time_start: 1564020600
+H1.W12@gap@1564196460:
+  applied_corrections: []
+  comment: gap, 0.75h from 2019-07-27T03:01:00Z to 2019-07-27T03:46:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564199160
+  time_start: 1564196460
+H1.W12@gap@1564226580:
+  applied_corrections: []
+  comment: gap, 0.583h from 2019-07-27T11:23:00Z to 2019-07-27T11:58:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564228680
+  time_start: 1564226580
+H1.W12@gap@1564228980:
+  applied_corrections: []
+  comment: gap, 0.617h from 2019-07-27T12:03:00Z to 2019-07-27T12:40:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564231200
+  time_start: 1564228980
+H1.W12@gap@1564247040:
+  applied_corrections: []
+  comment: gap, 0.6h from 2019-07-27T17:04:00Z to 2019-07-27T17:40:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564249200
+  time_start: 1564247040
+H1.W12@gap@1564307220:
+  applied_corrections: []
+  comment: gap, 0.583h from 2019-07-28T09:47:00Z to 2019-07-28T10:22:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564309320
+  time_start: 1564307220
+H1.W12@gap@1564376520:
+  applied_corrections: []
+  comment: gap, 0.633h from 2019-07-29T05:02:00Z to 2019-07-29T05:40:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564378800
+  time_start: 1564376520
+H1.W12@gap@1564414440:
+  applied_corrections: []
+  comment: gap, 0.6h from 2019-07-29T15:34:00Z to 2019-07-29T16:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564416600
+  time_start: 1564414440
+H1.W12@gap@1564449360:
+  applied_corrections: []
+  comment: gap, 0.6h from 2019-07-30T01:16:00Z to 2019-07-30T01:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564451520
+  time_start: 1564449360
+H1.W12@gap@1564521660:
+  applied_corrections: []
+  comment: gap, 0.817h from 2019-07-30T21:21:00Z to 2019-07-30T22:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564524600
+  time_start: 1564521660
+H1.W12@gap@1564595160:
+  applied_corrections: []
+  comment: gap, 0.8h from 2019-07-31T17:46:00Z to 2019-07-31T18:34:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564598040
+  time_start: 1564595160
+H1.W12@gap@1564773420:
+  applied_corrections: []
+  comment: gap, 0.6h from 2019-08-02T19:17:00Z to 2019-08-02T19:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1564775580
+  time_start: 1564773420
+H1.W12@gap@1565160180:
+  applied_corrections: []
+  comment: gap, 0.55h from 2019-08-07T06:43:00Z to 2019-08-07T07:16:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1565162160
+  time_start: 1565160180
+H1.W12@gap@1566166380:
+  applied_corrections: []
+  comment: gap, 0.65h from 2019-08-18T22:13:00Z to 2019-08-18T22:52:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1566168720
+  time_start: 1566166380
+H1.W12@gap@1566195900:
+  applied_corrections: []
+  comment: gap, 0.65h from 2019-08-19T06:25:00Z to 2019-08-19T07:04:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1566198240
+  time_start: 1566195900
+H1.W12@gap@1566748740:
+  applied_corrections: []
+  comment: gap, 0.583h from 2019-08-25T15:59:00Z to 2019-08-25T16:34:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1566750840
+  time_start: 1566748740
+H1.W12@gap@1566762540:
+  applied_corrections: []
+  comment: gap, 0.65h from 2019-08-25T19:49:00Z to 2019-08-25T20:28:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1566764880
+  time_start: 1566762540
+H1.W12@gap@1591602480:
+  applied_corrections: []
+  comment: gap, 106.55h from 2020-06-08T07:48:00Z to 2020-06-12T18:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1591986060
+  time_start: 1591602480
+H1.W12@gap@1592116140:
+  applied_corrections: []
+  comment: gap, 0.5h from 2020-06-14T06:29:00Z to 2020-06-14T06:59:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1592117940
+  time_start: 1592116140
+H1.W12@gap@1592173920:
+  applied_corrections: []
+  comment: gap, 0.667h from 2020-06-14T22:32:00Z to 2020-06-14T23:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1592176320
+  time_start: 1592173920
+H1.W12@gap@1593199500:
+  applied_corrections: []
+  comment: gap, 0.783h from 2020-06-26T19:25:00Z to 2020-06-26T20:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1593202320
+  time_start: 1593199500
+H1.W12@gap@1593915660:
+  applied_corrections: []
+  comment: gap, 0.75h from 2020-07-05T02:21:00Z to 2020-07-05T03:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1593918360
+  time_start: 1593915660
+H1.W12@gap@1595727180:
+  applied_corrections: []
+  comment: gap, 0.65h from 2020-07-26T01:33:00Z to 2020-07-26T02:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1595729520
+  time_start: 1595727180
+H1.W12@gap@1595962680:
+  applied_corrections: []
+  comment: gap, 0.633h from 2020-07-28T18:58:00Z to 2020-07-28T19:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1595964960
+  time_start: 1595962680
+H1.W12@gap@1597920120:
+  applied_corrections: []
+  comment: gap, 0.65h from 2020-08-20T10:42:00Z to 2020-08-20T11:21:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1597922460
+  time_start: 1597920120
+H1.W12@gap@1598503320:
+  applied_corrections: []
+  comment: gap, 0.5h from 2020-08-27T04:42:00Z to 2020-08-27T05:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1598505120
+  time_start: 1598503320
+H1.W12@gap@1601176020:
+  applied_corrections: []
+  comment: gap, 0.583h from 2020-09-27T03:07:00Z to 2020-09-27T03:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601178120
+  time_start: 1601176020
+H1.W12@gap@1601263920:
+  applied_corrections: []
+  comment: gap, 0.767h from 2020-09-28T03:32:00Z to 2020-09-28T04:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601266680
+  time_start: 1601263920
+H1.W12@gap@1601404200:
+  applied_corrections: []
+  comment: gap, 0.5h from 2020-09-29T18:30:00Z to 2020-09-29T19:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601406000
+  time_start: 1601404200
+H1.W12@gap@1601418060:
+  applied_corrections: []
+  comment: gap, 0.65h from 2020-09-29T22:21:00Z to 2020-09-29T23:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601420400
+  time_start: 1601418060
+H1.W12@gap@1601843280:
+  applied_corrections: []
+  comment: gap, 0.633h from 2020-10-04T20:28:00Z to 2020-10-04T21:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601845560
+  time_start: 1601843280
+H1.W12@gap@1601924580:
+  applied_corrections: []
+  comment: gap, 0.65h from 2020-10-05T19:03:00Z to 2020-10-05T19:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1601926920
+  time_start: 1601924580
+H1.W12@gap@1602026940:
+  applied_corrections: []
+  comment: gap, 0.817h from 2020-10-06T23:29:00Z to 2020-10-07T00:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602029880
+  time_start: 1602026940
+H1.W12@gap@1602059460:
+  applied_corrections: []
+  comment: gap, 0.583h from 2020-10-07T08:31:00Z to 2020-10-07T09:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602061560
+  time_start: 1602059460
+H1.W12@gap@1602077520:
+  applied_corrections: []
+  comment: gap, 0.567h from 2020-10-07T13:32:00Z to 2020-10-07T14:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602079560
+  time_start: 1602077520
+H1.W12@gap@1602101040:
+  applied_corrections: []
+  comment: gap, 0.633h from 2020-10-07T20:04:00Z to 2020-10-07T20:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602103320
+  time_start: 1602101040
+H1.W12@gap@1602109500:
+  applied_corrections: []
+  comment: gap, 0.583h from 2020-10-07T22:25:00Z to 2020-10-07T23:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602111600
+  time_start: 1602109500
+H1.W12@gap@1602196800:
+  applied_corrections: []
+  comment: gap, 0.633h from 2020-10-08T22:40:00Z to 2020-10-08T23:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602199080
+  time_start: 1602196800
+H1.W12@gap@1602258180:
+  applied_corrections: []
+  comment: gap, 0.783h from 2020-10-09T15:43:00Z to 2020-10-09T16:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602261000
+  time_start: 1602258180
+H1.W12@gap@1602265380:
+  applied_corrections: []
+  comment: gap, 0.583h from 2020-10-09T17:43:00Z to 2020-10-09T18:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602267480
+  time_start: 1602265380
+H1.W12@gap@1602390720:
+  applied_corrections: []
+  comment: gap, 0.567h from 2020-10-11T04:32:00Z to 2020-10-11T05:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602392760
+  time_start: 1602390720
+H1.W12@gap@1602431640:
+  applied_corrections: []
+  comment: gap, 0.6h from 2020-10-11T15:54:00Z to 2020-10-11T16:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602433800
+  time_start: 1602431640
+H1.W12@gap@1602467820:
+  applied_corrections: []
+  comment: gap, 0.65h from 2020-10-12T01:57:00Z to 2020-10-12T02:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602470160
+  time_start: 1602467820
+H1.W12@gap@1602485880:
+  applied_corrections: []
+  comment: gap, 0.633h from 2020-10-12T06:58:00Z to 2020-10-12T07:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602488160
+  time_start: 1602485880
+H1.W12@gap@1602508740:
+  applied_corrections: []
+  comment: gap, 0.583h from 2020-10-12T13:19:00Z to 2020-10-12T13:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602510840
+  time_start: 1602508740
+H1.W12@gap@1602610560:
+  applied_corrections: []
+  comment: gap, 0.6h from 2020-10-13T17:36:00Z to 2020-10-13T18:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602612720
+  time_start: 1602610560
+H1.W12@gap@1602613560:
+  applied_corrections: []
+  comment: gap, 0.767h from 2020-10-13T18:26:00Z to 2020-10-13T19:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1602616320
+  time_start: 1602613560
+H1.W12@gap@1603991160:
+  applied_corrections: []
+  comment: gap, 0.5h from 2020-10-29T17:06:00Z to 2020-10-29T17:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1603992960
+  time_start: 1603991160
+H1.W12@gap@1604582880:
+  applied_corrections: []
+  comment: gap, 0.983h from 2020-11-05T13:28:00Z to 2020-11-05T14:27:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1604586420
+  time_start: 1604582880
+H1.W12@gap@1604636640:
+  applied_corrections: []
+  comment: gap, 3.0h from 2020-11-06T04:24:00Z to 2020-11-06T07:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1604647440
+  time_start: 1604636640
+H1.W12@gap@1611986820:
+  applied_corrections: []
+  comment: gap, 5.033h from 2021-01-30T06:07:00Z to 2021-01-30T11:09:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1612004940
+  time_start: 1611986820
+H1.W12@gap@1612004940:
+  applied_corrections: []
+  comment: gap, 1.033h from 2021-01-30T11:09:00Z to 2021-01-30T12:11:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1612008660
+  time_start: 1612004940
+H1.W12@gap@1622873880:
+  applied_corrections: []
+  comment: gap, 0.8h from 2021-06-05T06:18:00Z to 2021-06-05T07:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1622876760
+  time_start: 1622873880
+H1.W12@gap@1624045860:
+  applied_corrections: []
+  comment: gap, 0.55h from 2021-06-18T19:51:00Z to 2021-06-18T20:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1624047840
+  time_start: 1624045860
+H1.W12@gap@1624166280:
+  applied_corrections: []
+  comment: gap, 0.6h from 2021-06-20T05:18:00Z to 2021-06-20T05:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1624168440
+  time_start: 1624166280
+H1.W12@gap@1627537560:
+  applied_corrections: []
+  comment: gap, 0.633h from 2021-07-29T05:46:00Z to 2021-07-29T06:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1627539840
+  time_start: 1627537560
+H1.W12@gap@1627903800:
+  applied_corrections: []
+  comment: gap, 0.6h from 2021-08-02T11:30:00Z to 2021-08-02T12:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1627905960
+  time_start: 1627903800
+H1.W12@gap@1628192880:
+  applied_corrections: []
+  comment: gap, 0.6h from 2021-08-05T19:48:00Z to 2021-08-05T20:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1628195040
+  time_start: 1628192880
+H1.W12@gap@1628606580:
+  applied_corrections: []
+  comment: gap, 0.583h from 2021-08-10T14:43:00Z to 2021-08-10T15:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1628608680
+  time_start: 1628606580
+H1.W12@gap@1628615040:
+  applied_corrections: []
+  comment: gap, 0.633h from 2021-08-10T17:04:00Z to 2021-08-10T17:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1628617320
+  time_start: 1628615040
+H1.W12@gap@1629443640:
+  applied_corrections: []
+  comment: gap, 0.667h from 2021-08-20T07:14:00Z to 2021-08-20T07:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1629446040
+  time_start: 1629443640
+H1.W12@gap@1629462960:
+  applied_corrections: []
+  comment: gap, 0.6h from 2021-08-20T12:36:00Z to 2021-08-20T13:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1629465120
+  time_start: 1629462960
+H1.W12@gap@1642252920:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-01-15T13:22:00Z to 2022-01-15T14:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642255200
+  time_start: 1642252920
+H1.W12@gap@1642257120:
+  applied_corrections: []
+  comment: gap, 0.567h from 2022-01-15T14:32:00Z to 2022-01-15T15:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642259160
+  time_start: 1642257120
+H1.W12@gap@1642261980:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-01-15T15:53:00Z to 2022-01-15T16:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642264200
+  time_start: 1642261980
+H1.W12@gap@1642277640:
+  applied_corrections: []
+  comment: gap, 0.783h from 2022-01-15T20:14:00Z to 2022-01-15T21:01:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642280460
+  time_start: 1642277640
+H1.W12@gap@1642281780:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-01-15T21:23:00Z to 2022-01-15T22:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642284000
+  time_start: 1642281780
+H1.W12@gap@1642286040:
+  applied_corrections: []
+  comment: gap, 0.733h from 2022-01-15T22:34:00Z to 2022-01-15T23:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642288680
+  time_start: 1642286040
+H1.W12@gap@1642299840:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-01-16T02:24:00Z to 2022-01-16T02:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642301640
+  time_start: 1642299840
+H1.W12@gap@1642345620:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-01-16T15:07:00Z to 2022-01-16T15:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642347720
+  time_start: 1642345620
+H1.W12@gap@1642369140:
+  applied_corrections: []
+  comment: gap, 0.75h from 2022-01-16T21:39:00Z to 2022-01-16T22:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642371840
+  time_start: 1642369140
+H1.W12@gap@1642381200:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-01-17T01:00:00Z to 2022-01-17T01:37:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642383420
+  time_start: 1642381200
+H1.W12@gap@1642456440:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-01-17T21:54:00Z to 2022-01-17T22:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642458600
+  time_start: 1642456440
+H1.W12@gap@1642508880:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-01-18T12:28:00Z to 2022-01-18T13:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642511160
+  time_start: 1642508880
+H1.W12@gap@1642545000:
+  applied_corrections: []
+  comment: gap, 0.9h from 2022-01-18T22:30:00Z to 2022-01-18T23:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642548240
+  time_start: 1642545000
+H1.W12@gap@1642550400:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-01-19T00:00:00Z to 2022-01-19T00:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642552560
+  time_start: 1642550400
+H1.W12@gap@1642651560:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-01-20T04:06:00Z to 2022-01-20T04:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642653360
+  time_start: 1642651560
+H1.W12@gap@1642654020:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-01-20T04:47:00Z to 2022-01-20T05:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642656240
+  time_start: 1642654020
+H1.W12@gap@1642706400:
+  applied_corrections: []
+  comment: gap, 0.567h from 2022-01-20T19:20:00Z to 2022-01-20T19:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1642708440
+  time_start: 1642706400
+H1.W12@gap@1649310060:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-04-07T05:41:00Z to 2022-04-07T06:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649312280
+  time_start: 1649310060
+H1.W12@gap@1649333520:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-04-07T12:12:00Z to 2022-04-07T12:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649335680
+  time_start: 1649333520
+H1.W12@gap@1649351580:
+  applied_corrections: []
+  comment: gap, 1.017h from 2022-04-07T17:13:00Z to 2022-04-07T18:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649355240
+  time_start: 1649351580
+H1.W12@gap@1649371440:
+  applied_corrections: []
+  comment: gap, 0.767h from 2022-04-07T22:44:00Z to 2022-04-07T23:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649374200
+  time_start: 1649371440
+H1.W12@gap@1649379900:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-04-08T01:05:00Z to 2022-04-08T01:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649382120
+  time_start: 1649379900
+H1.W12@gap@1649405160:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-04-08T08:06:00Z to 2022-04-08T08:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649406960
+  time_start: 1649405160
+H1.W12@gap@1649515380:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-04-09T14:43:00Z to 2022-04-09T15:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649517480
+  time_start: 1649515380
+H1.W12@gap@1649521440:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-04-09T16:24:00Z to 2022-04-09T17:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649523600
+  time_start: 1649521440
+H1.W12@gap@1649547300:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-04-09T23:35:00Z to 2022-04-10T00:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649549520
+  time_start: 1649547300
+H1.W12@gap@1649556360:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-04-10T02:06:00Z to 2022-04-10T02:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649558520
+  time_start: 1649556360
+H1.W12@gap@1649634660:
+  applied_corrections: []
+  comment: gap, 0.65h from 2022-04-10T23:51:00Z to 2022-04-11T00:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649637000
+  time_start: 1649634660
+H1.W12@gap@1649715360:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-04-11T22:16:00Z to 2022-04-11T22:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649717640
+  time_start: 1649715360
+H1.W12@gap@1649976120:
+  applied_corrections: []
+  comment: gap, 0.9h from 2022-04-14T22:42:00Z to 2022-04-14T23:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1649979360
+  time_start: 1649976120
+H1.W12@gap@1650077880:
+  applied_corrections: []
+  comment: gap, 0.733h from 2022-04-16T02:58:00Z to 2022-04-16T03:42:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1650080520
+  time_start: 1650077880
+H1.W12@gap@1650317580:
+  applied_corrections: []
+  comment: gap, 0.65h from 2022-04-18T21:33:00Z to 2022-04-18T22:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1650319920
+  time_start: 1650317580
+H1.W12@gap@1650358440:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-04-19T08:54:00Z to 2022-04-19T09:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1650360240
+  time_start: 1650358440
+H1.W12@gap@1650648720:
+  applied_corrections: []
+  comment: gap, 0.767h from 2022-04-22T17:32:00Z to 2022-04-22T18:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1650651480
+  time_start: 1650648720
+H1.W12@gap@1650736080:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-04-23T17:48:00Z to 2022-04-23T18:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1650738240
+  time_start: 1650736080
+H1.W12@gap@1652325420:
+  applied_corrections: []
+  comment: gap, 0.817h from 2022-05-12T03:17:00Z to 2022-05-12T04:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1652328360
+  time_start: 1652325420
+H1.W12@gap@1652350680:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-05-12T10:18:00Z to 2022-05-12T10:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1652352480
+  time_start: 1652350680
+H1.W12@gap@1652357340:
+  applied_corrections: []
+  comment: gap, 0.75h from 2022-05-12T12:09:00Z to 2022-05-12T12:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1652360040
+  time_start: 1652357340
+H1.W12@gap@1652360340:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-05-12T12:59:00Z to 2022-05-12T13:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1652362560
+  time_start: 1652360340
+H1.W12@gap@1654791120:
+  applied_corrections: []
+  comment: gap, 1.583h from 2022-06-09T16:12:00Z to 2022-06-09T17:47:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1654796820
+  time_start: 1654791120
+H1.W12@gap@1657738440:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-07-13T18:54:00Z to 2022-07-13T19:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1657740600
+  time_start: 1657738440
+H1.W12@gap@1657740840:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-07-13T19:34:00Z to 2022-07-13T20:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1657743120
+  time_start: 1657740840
+H1.W12@gap@1657743240:
+  applied_corrections: []
+  comment: gap, 0.667h from 2022-07-13T20:14:00Z to 2022-07-13T20:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1657745640
+  time_start: 1657743240
+H1.W12@gap@1657802280:
+  applied_corrections: []
+  comment: gap, 0.567h from 2022-07-14T12:38:00Z to 2022-07-14T13:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1657804320
+  time_start: 1657802280
+H1.W12@gap@1657820340:
+  applied_corrections: []
+  comment: gap, 0.95h from 2022-07-14T17:39:00Z to 2022-07-14T18:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1657823760
+  time_start: 1657820340
+H1.W12@gap@1658385720:
+  applied_corrections: []
+  comment: gap, 0.8h from 2022-07-21T06:42:00Z to 2022-07-21T07:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1658388600
+  time_start: 1658385720
+H1.W12@gap@1658558580:
+  applied_corrections: []
+  comment: gap, 0.667h from 2022-07-23T06:43:00Z to 2022-07-23T07:23:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1658560980
+  time_start: 1658558580
+H1.W12@gap@1658560980:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-07-23T07:23:00Z to 2022-07-23T07:53:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1658562780
+  time_start: 1658560980
+H1.W12@gap@1658774220:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-07-25T18:37:00Z to 2022-07-25T19:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1658776320
+  time_start: 1658774220
+H1.W12@gap@1659337920:
+  applied_corrections: []
+  comment: gap, 0.6h from 2022-08-01T07:12:00Z to 2022-08-01T07:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1659340080
+  time_start: 1659337920
+H1.W12@gap@1659403560:
+  applied_corrections: []
+  comment: gap, 0.567h from 2022-08-02T01:26:00Z to 2022-08-02T02:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1659405600
+  time_start: 1659403560
+H1.W12@gap@1659678120:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-08-05T05:42:00Z to 2022-08-05T06:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1659679920
+  time_start: 1659678120
+H1.W12@gap@1659733560:
+  applied_corrections: []
+  comment: gap, 0.9h from 2022-08-05T21:06:00Z to 2022-08-05T22:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1659736800
+  time_start: 1659733560
+H1.W12@gap@1660098480:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-08-10T02:28:00Z to 2022-08-10T03:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1660100760
+  time_start: 1660098480
+H1.W12@gap@1660630860:
+  applied_corrections: []
+  comment: gap, 0.65h from 2022-08-16T06:21:00Z to 2022-08-16T07:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1660633200
+  time_start: 1660630860
+H1.W12@gap@1661053620:
+  applied_corrections: []
+  comment: gap, 0.533h from 2022-08-21T03:47:00Z to 2022-08-21T04:19:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661055540
+  time_start: 1661053620
+H1.W12@gap@1661230680:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-08-23T04:58:00Z to 2022-08-23T05:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661232960
+  time_start: 1661230680
+H1.W12@gap@1661281200:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-08-23T19:00:00Z to 2022-08-23T19:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661283000
+  time_start: 1661281200
+H1.W12@gap@1661290860:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-08-23T21:41:00Z to 2022-08-23T22:18:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661293080
+  time_start: 1661290860
+H1.W12@gap@1661452200:
+  applied_corrections: []
+  comment: gap, 1.0h from 2022-08-25T18:30:00Z to 2022-08-25T19:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661455800
+  time_start: 1661452200
+H1.W12@gap@1661461260:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-08-25T21:01:00Z to 2022-08-25T21:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661463360
+  time_start: 1661461260
+H1.W12@gap@1661626200:
+  applied_corrections: []
+  comment: gap, 0.767h from 2022-08-27T18:50:00Z to 2022-08-27T19:36:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661628960
+  time_start: 1661626200
+H1.W12@gap@1661720100:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-08-28T20:55:00Z to 2022-08-28T21:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1661722200
+  time_start: 1661720100
+H1.W12@gap@1663795320:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-09-21T21:22:00Z to 2022-09-21T22:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1663797600
+  time_start: 1663795320
+H1.W12@gap@1663806120:
+  applied_corrections: []
+  comment: gap, 0.833h from 2022-09-22T00:22:00Z to 2022-09-22T01:12:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1663809120
+  time_start: 1663806120
+H1.W12@gap@1664782260:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-10-03T07:31:00Z to 2022-10-03T08:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1664784360
+  time_start: 1664782260
+H1.W12@gap@1669806780:
+  applied_corrections: []
+  comment: gap, 0.583h from 2022-11-30T11:13:00Z to 2022-11-30T11:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1669808880
+  time_start: 1669806780
+H1.W12@gap@1670099400:
+  applied_corrections: []
+  comment: gap, 0.5h from 2022-12-03T20:30:00Z to 2022-12-03T21:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1670101200
+  time_start: 1670099400
+H1.W12@gap@1670116260:
+  applied_corrections: []
+  comment: gap, 0.633h from 2022-12-04T01:11:00Z to 2022-12-04T01:49:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1670118540
+  time_start: 1670116260
+H1.W12@gap@1670124120:
+  applied_corrections: []
+  comment: gap, 0.65h from 2022-12-04T03:22:00Z to 2022-12-04T04:01:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1670126460
+  time_start: 1670124120
+H1.W12@gap@1670372220:
+  applied_corrections: []
+  comment: gap, 0.617h from 2022-12-07T00:17:00Z to 2022-12-07T00:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1670374440
+  time_start: 1670372220
+H1.W12@gap@1677258960:
+  applied_corrections: []
+  comment: gap, 0.633h from 2023-02-24T17:16:00Z to 2023-02-24T17:54:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1677261240
+  time_start: 1677258960
+H1.W12@gap@1677308940:
+  applied_corrections: []
+  comment: gap, 0.65h from 2023-02-25T07:09:00Z to 2023-02-25T07:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1677311280
+  time_start: 1677308940
+H1.W12@gap@1677353520:
+  applied_corrections: []
+  comment: gap, 0.567h from 2023-02-25T19:32:00Z to 2023-02-25T20:06:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1677355560
+  time_start: 1677353520
+H1.W12@gap@1677387840:
+  applied_corrections: []
+  comment: gap, 0.733h from 2023-02-26T05:04:00Z to 2023-02-26T05:48:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1677390480
+  time_start: 1677387840
+H1.W12@gap@1678425300:
+  applied_corrections: []
+  comment: gap, 0.75h from 2023-03-10T05:15:00Z to 2023-03-10T06:00:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1678428000
+  time_start: 1678425300
+H1.W12@gap@1682741700:
+  applied_corrections: []
+  comment: gap, 5.917h from 2023-04-29T04:15:00Z to 2023-04-29T10:10:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1682763000
+  time_start: 1682741700
+H1.W12@gap@1689460200:
+  applied_corrections: []
+  comment: gap, 32.733h from 2023-07-15T22:30:00Z to 2023-07-17T07:14:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1689578040
+  time_start: 1689460200
+H1.W12@gap@1691873700:
+  applied_corrections: []
+  comment: gap, 0.583h from 2023-08-12T20:55:00Z to 2023-08-12T21:30:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1691875800
+  time_start: 1691873700
+H1.W12@gap@1692431280:
+  applied_corrections: []
+  comment: gap, 8.117h from 2023-08-19T07:48:00Z to 2023-08-19T15:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692460500
+  time_start: 1692431280
+H1.W12@gap@1692460500:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-08-19T15:55:00Z to 2023-08-20T02:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692500100
+  time_start: 1692460500
+H1.W12@gap@1692500100:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-08-20T02:55:00Z to 2023-08-20T13:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692539700
+  time_start: 1692500100
+H1.W12@gap@1692579300:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-08-21T00:55:00Z to 2023-08-21T11:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692618900
+  time_start: 1692579300
+H1.W12@gap@1692618900:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-08-21T11:55:00Z to 2023-08-21T22:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692658500
+  time_start: 1692618900
+H1.W12@gap@1692658500:
+  applied_corrections: []
+  comment: gap, 8.5h from 2023-08-21T22:55:00Z to 2023-08-22T07:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692689100
+  time_start: 1692658500
+H1.W12@gap@1692690900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-08-22T07:55:00Z to 2023-08-22T08:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1692692700
+  time_start: 1692690900
+H1.W12@gap@1693490100:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-08-31T13:55:00Z to 2023-09-01T00:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1693529700
+  time_start: 1693490100
+H1.W12@gap@1693529700:
+  applied_corrections: []
+  comment: gap, 6.5h from 2023-09-01T00:55:00Z to 2023-09-01T07:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1693553100
+  time_start: 1693529700
+H1.W12@gap@1693553220:
+  applied_corrections: []
+  comment: gap, 4.467h from 2023-09-01T07:27:00Z to 2023-09-01T11:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1693569300
+  time_start: 1693553220
+H1.W12@gap@1693569300:
+  applied_corrections: []
+  comment: gap, 11.0h from 2023-09-01T11:55:00Z to 2023-09-01T22:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1693608900
+  time_start: 1693569300
+H1.W12@gap@1693608900:
+  applied_corrections: []
+  comment: gap, 8.5h from 2023-09-01T22:55:00Z to 2023-09-02T07:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1693639500
+  time_start: 1693608900
+H1.W12@gap@1694301900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-09T23:25:00Z to 2023-09-09T23:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694303700
+  time_start: 1694301900
+H1.W12@gap@1694309100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T01:25:00Z to 2023-09-10T01:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694310900
+  time_start: 1694309100
+H1.W12@gap@1694310900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T01:55:00Z to 2023-09-10T02:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694312700
+  time_start: 1694310900
+H1.W12@gap@1694312700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T02:25:00Z to 2023-09-10T02:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694314500
+  time_start: 1694312700
+H1.W12@gap@1694314500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T02:55:00Z to 2023-09-10T03:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694316300
+  time_start: 1694314500
+H1.W12@gap@1694318100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T03:55:00Z to 2023-09-10T04:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694319900
+  time_start: 1694318100
+H1.W12@gap@1694319900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T04:25:00Z to 2023-09-10T04:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694321700
+  time_start: 1694319900
+H1.W12@gap@1694321700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-10T04:55:00Z to 2023-09-10T05:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694323500
+  time_start: 1694321700
+H1.W12@gap@1694591520:
+  applied_corrections: []
+  comment: gap, 0.55h from 2023-09-13T07:52:00Z to 2023-09-13T08:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694593500
+  time_start: 1694591520
+H1.W12@gap@1694675880:
+  applied_corrections: []
+  comment: gap, 0.617h from 2023-09-14T07:18:00Z to 2023-09-14T07:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694678100
+  time_start: 1694675880
+H1.W12@gap@1694910300:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T00:25:00Z to 2023-09-17T00:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694912100
+  time_start: 1694910300
+H1.W12@gap@1694917500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T02:25:00Z to 2023-09-17T02:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694919300
+  time_start: 1694917500
+H1.W12@gap@1694919300:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T02:55:00Z to 2023-09-17T03:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694921100
+  time_start: 1694919300
+H1.W12@gap@1694921100:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T03:25:00Z to 2023-09-17T03:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694922900
+  time_start: 1694921100
+H1.W12@gap@1694922900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T03:55:00Z to 2023-09-17T04:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694924700
+  time_start: 1694922900
+H1.W12@gap@1694924700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T04:25:00Z to 2023-09-17T04:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694926500
+  time_start: 1694924700
+H1.W12@gap@1694926500:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T04:55:00Z to 2023-09-17T05:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694928300
+  time_start: 1694926500
+H1.W12@gap@1694928300:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T05:25:00Z to 2023-09-17T05:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694930100
+  time_start: 1694928300
+H1.W12@gap@1694931900:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T06:25:00Z to 2023-09-17T06:55:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694933700
+  time_start: 1694931900
+H1.W12@gap@1694933700:
+  applied_corrections: []
+  comment: gap, 0.5h from 2023-09-17T06:55:00Z to 2023-09-17T07:25:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1694935500
+  time_start: 1694933700
+H1.W12@gap@1698641160:
+  applied_corrections: []
+  comment: gap, 0.633h from 2023-10-30T04:46:00Z to 2023-10-30T05:24:00Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.W12
+  time_end: 1698643440
+  time_start: 1698641160

@@ -1,0 +1,60 @@
+{
+  "fingerprint": "b1841924eadb01ff71726caebb56e5a5fe5a83cd42f054acb0bacfb77ade8f68",
+  "identity": {
+    "parent_fingerprint": "dded7d9078ad4c5a2bfd98457f4a00cfe844f75c90e5de14a0a09e7efbf668c6",
+    "config": "0e1ee17b20e4f2226403c685ed82c18141141700ee6d174ad9ebd9a52c481128"
+  },
+  "code": {
+    "science": "f30531ad5ff7a1370b86be4e69f301901ec4322a4cdc2272bdc7c5608991c1be",
+    "all_code": "db6485d70401cfa667c00e559a1faf3c25010e14886b10833b43e4c0590f6fd8",
+    "files": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "calibration/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "calibration/advanced.py": "7bd07b4f147a4320559517a6edc111d7d370129751310ec1680abbdbb68a580f",
+      "calibration/conformal.py": "67fb4e9ed964e2747e7207336222ffffd504adda38a61821798a992400d33960",
+      "calibration/sensitivity.py": "5221d2c7a76a65f0ca1d5fab0fb4f6595a4e3293043a8f41ff222a6f2c9c3839",
+      "common.py": "9ab81625c4b0b8455218c71de149e1e73fb39f980876992af51b4493961e7183",
+      "data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/benchmark.py": "921922b6de7cb68606c4ad2a1c7d5fd72fc20000638f429c3c5605433ca674d1",
+      "data/controlled.py": "fc1c1cd377b4af5a407a325bd0f618e7bb31aa684acda3c6a3749be7cfbee7dd",
+      "data/design.py": "a232877f08972769ae0bef9c41df7f1f193cc9ca8dcd3d4cf8ad561de7460ec4",
+      "data/masking.py": "289bbf789b777c62dae29571dcf8cc9c8d2e5900911a817fd58c003e4d8e7d17",
+      "data/reference.py": "e7fe7a3e5db1f3f5668cb00a3029ac39222047d4e191e716511b3efa71ad05b2",
+      "data/sampling.py": "51f1ba7954b5a8e611a92e548cb768674c461e90bdcb55d0a43d8e339a971cde",
+      "data/support.py": "cc41f6e6f5c1e75bc90f6bfd4be0c1ae67adc17b857c60a62aad655c00a557c7",
+      "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evaluation/diagnostics.py": "cac9130fd300260524b20b552e0c09035b64a2850f5b21f08822e4a2df3b1ab5",
+      "evaluation/invariants.py": "1de76f4d2a98959c8094a753fb2eb0a9dbe75254203a00ef6fddc3eeec56d6e3",
+      "evaluation/metrics.py": "3f3d099836ad3ac65140674e6a2eefdcd0ce11f8a3e7f5c209705473015f361e",
+      "evaluation/point_report.py": "96946e66c0044ba9420888e3155a5976192a4eb6b575ee90b91ecf85214ea84e",
+      "evaluation/prediction.py": "e5869c6735266b92666ba1721f5caf2d1702d6ef2c879f720454754ec2585327",
+      "evaluation/reporting.py": "0ab2f62a3a1fe65cef2a2d89b25b5aedb9f4f335860cafd32bd9a550d9ae34a4",
+      "evaluation/science.py": "3609c077f4bef41e74341f563e7cd5a3f786ada180c7ecefc5b10d7116ef1793",
+      "evaluation/sensitivity.py": "98cfac14d40f782665a6096eb6e8730c9d612343af7c36e37ca5c94ab474db2b",
+      "evaluation/statistics.py": "82745280ec5f816d35f9407904a8c3a921ccf1651452aa104d4a565015db32c7",
+      "evaluation/storage.py": "33f03f8acec54cfdb3cdaaa06bec029e403862e0253f89b656d61a3f9c77a250",
+      "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/classical.py": "1444f66638665cf96dbae98c8127898d39563a00aee695b9f6b4da587d51dc8d",
+      "models/neural.py": "de7cd4b3c5211a66d64872c6855dedfce43e55a5c4dbbf4f356cbcfaf246de9a",
+      "models/registry.py": "084cea70780c2c1079d7dc3e9e065364fe170d737a1d17ae3d0ad2e8791a7933",
+      "models/structured.py": "0979b690cf730fdf830290b0753eec5541fab91af933f7f76185013e41a3f0de",
+      "paths.py": "835c544aa4585e8bfe9cb8bb21c8a40c68777318951f89bb912f5fb91f9b9bf4",
+      "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pipeline/analysis.py": "f26f7b34f9789a4c6d630cfec18aa1035ed74cfc26cc66c6a249a27032afbe8a",
+      "pipeline/budget.py": "5f6adc165b97648f4db09e53bc6a88daf7910f0fbb60216d4af3eab4ed284c7a",
+      "pipeline/ownership.py": "058792685f045095c200ec6cab159b24d0fdf12cf8b32c0bdfc546b3e9fa76e8",
+      "pipeline/progress.py": "632ee63321f2e5b54fe2108d211031b48af0e47ec1bc599c860a6d151312bc78",
+      "pipeline/study.py": "a7cb569b37e4756af346a8ac2f55fac36f8ac0a398911698126a454dbaf5ac8b",
+      "pipeline/worker.py": "9f490566033a3cffa05790ea41b89ada5d893a5c8c91280318a9dda68a90b7fd",
+      "publication/__init__.py": "d5c3fe5b1b12c51b85af9d731803f913b004fbe4f12a8d240bfc06a83e8865d1",
+      "publication/common.py": "7c102f941ecb19cef589fc6d6e16285d2e20d1020f6ef9dd0bb816389a0272ae"
+    },
+    "private_files": {},
+    "readme_sha256": "637f15ba6e3cb6d39ed2bd305825fae94a77fcf09966c97b31a9b8346364792a",
+    "entrypoint_sha256": "8baf897c494f0ccc2751fd0c07ffb9c4aaebd01d3293517064498cc1db96444e"
+  },
+  "revision": {
+    "mode": "temporal_backtest",
+    "parent_run_id": "donor_imputation_20261126_180754_145233"
+  }
+}

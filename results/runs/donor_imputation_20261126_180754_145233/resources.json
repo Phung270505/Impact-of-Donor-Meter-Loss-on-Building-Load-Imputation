@@ -1,0 +1,6 @@
+{
+  "paper_id": "donor_imputation",
+  "jobs": 120,
+  "run_training_seconds": 66707.98700000014,
+  "cost_policy": "own-study ledger; includes tuning, failures and retries"
+}

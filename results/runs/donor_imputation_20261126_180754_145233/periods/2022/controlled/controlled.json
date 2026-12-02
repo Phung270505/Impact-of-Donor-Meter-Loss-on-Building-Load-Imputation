@@ -1,0 +1,16 @@
+{
+  "recipe": "f1a3a4e1ea5464ca4619b472e54bccd041d9066fd4ce453ce6ffb3b6878490d5",
+  "design": "balanced_meter_blocks",
+  "instances": 8120,
+  "source_counts": {
+    "calibration": 104,
+    "meta": 96,
+    "test": 206
+  },
+  "sha256": {
+    "manifest.parquet": "e6b0859acb6321fcd9fff4d7cf6be75305717883b5749ac2d14eba643f21a6e4",
+    "masks.npz": "b517bdfa0cb22f845c706494cf4e5878afa24b94bf9c418eaaf5e3dfdf3682c5",
+    "rejections.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "design_audit.json": "0e13647ba7f8a94b876ee64997298c42385326e0c2126aadace0f491c288ccbf"
+  }
+}

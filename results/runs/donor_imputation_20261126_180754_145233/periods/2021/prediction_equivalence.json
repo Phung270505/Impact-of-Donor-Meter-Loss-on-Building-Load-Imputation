@@ -1,0 +1,105 @@
+{
+  "records": [
+    {
+      "model": "linear",
+      "seed": null,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "seasonal",
+      "seed": null,
+      "target_prediction_float32_sha256": "23038f0879122f4263d6795df57ad76f1aad49e9ec66eede48544775f17b266a"
+    },
+    {
+      "model": "seasonal_blend",
+      "seed": null,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "ridge",
+      "seed": 11,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "ridge",
+      "seed": 22,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "ridge",
+      "seed": 33,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "xgboost",
+      "seed": 11,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "xgboost",
+      "seed": 22,
+      "target_prediction_float32_sha256": "474a238d793d3756ee48711edd77a11c48309215021ff2f2351a73c0d4b5148e"
+    },
+    {
+      "model": "xgboost",
+      "seed": 33,
+      "target_prediction_float32_sha256": "fc67dccb1686808372d246101331a7c66676162427427ec9c99c27a3a5dbad3b"
+    },
+    {
+      "model": "kalman",
+      "seed": null,
+      "target_prediction_float32_sha256": "25d9c0b06ab630c1a4d0f57a31225d31e52011eb546d9f0eccfb6d7fd9250559"
+    },
+    {
+      "model": "softimpute",
+      "seed": null,
+      "target_prediction_float32_sha256": "2cb5a468a48b205cb68dc804bcb7a727cdef8b9e0b3c2efb3573a0c54b0ed258"
+    },
+    {
+      "model": "extratrees",
+      "seed": 11,
+      "target_prediction_float32_sha256": "af3bf0fe078222bbb33676f55f80064d186e40105e267fddd1698c4cc0a13c4a"
+    },
+    {
+      "model": "extratrees",
+      "seed": 22,
+      "target_prediction_float32_sha256": "ac297e2a6a10d66d3ae62ed3aa3bd105281136cb4113b90232ce445900376d92"
+    },
+    {
+      "model": "extratrees",
+      "seed": 33,
+      "target_prediction_float32_sha256": "e58f8988525a21386c778c5a040b489a10b3b6cbc051e4a70ffd53201e8415de"
+    },
+    {
+      "model": "saits",
+      "seed": 11,
+      "target_prediction_float32_sha256": "36acfdde0f006073a00aa8c90728282f2939e9136ec788ed30a7ecdb27e7edc4"
+    },
+    {
+      "model": "saits",
+      "seed": 22,
+      "target_prediction_float32_sha256": "3ed14e75f81eb1c89c65771a0f4a60d9804536462d4e7e16b9488b3ba4dedd06"
+    },
+    {
+      "model": "saits",
+      "seed": 33,
+      "target_prediction_float32_sha256": "3bf267089c7ff871bab7706826331327e9d04ab3a3e0d5ef218a3db8dbcdfa9c"
+    },
+    {
+      "model": "brits",
+      "seed": 11,
+      "target_prediction_float32_sha256": "9e24d6d46a6d3e55402be6c2b10b635af8e7fb25937be59cdbe20b1f10a83445"
+    },
+    {
+      "model": "brits",
+      "seed": 22,
+      "target_prediction_float32_sha256": "d2f5f806593343294e1c6de58bddba10b9a61cd0c0f4a69f19b1bec95c9eb3a5"
+    },
+    {
+      "model": "brits",
+      "seed": 33,
+      "target_prediction_float32_sha256": "86ac8a1af1ccc5ac3a72fd3e2a910cdb329c6f0b7a6226d75637c6d3973388b1"
+    }
+  ],
+  "distinct_prediction_streams": 14
+}

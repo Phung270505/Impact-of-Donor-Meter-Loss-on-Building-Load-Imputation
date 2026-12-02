@@ -1,0 +1,107 @@
+{
+  "recipe": "6d69274abc8c0b96fdf137e0e2577972347abbc3db6ee80ee6aea32553f01001",
+  "source_counts": {
+    "calibration": 362,
+    "meta": 186,
+    "test": 3315,
+    "train": 5463
+  },
+  "selected_counts": {
+    "meta": 172,
+    "calibration": 353,
+    "test": 572
+  },
+  "independent_episode_count": 1097,
+  "source_weeks": {
+    "calibration": 27,
+    "meta": 24,
+    "test": 52
+  },
+  "recipient_weeks": {
+    "calibration": 26,
+    "meta": 26,
+    "test": 42
+  },
+  "span_eligible_fraction": 0.9980701190093277,
+  "span_duration_covered_fraction": 0.4082420991533735,
+  "rejected": 2790,
+  "note": "Replay is semi-synthetic, issue-derived co-missingness; no hardware-cause or MNAR claim.",
+  "research_status": "independent_final_rerun",
+  "source_selection_policy": "all_eligible_episodes_without_historical_exclusions",
+  "prior_test_exposure": true,
+  "empirical_census": true,
+  "selected_episode_fraction_all_source": 0.11761552482041385,
+  "selected_span_duration_fraction_all_source": 0.04153073274222925,
+  "selected_episode_fraction_by_split": {
+    "meta": 0.9247311827956989,
+    "calibration": 0.9751381215469613,
+    "test": 0.17254901960784313
+  },
+  "feasible_condition_counts": [
+    {
+      "split": "calibration",
+      "condition": "canonical-support-block",
+      "count": 505
+    },
+    {
+      "split": "calibration",
+      "condition": "desynchronized",
+      "count": 505
+    },
+    {
+      "split": "calibration",
+      "condition": "empirical",
+      "count": 505
+    },
+    {
+      "split": "calibration",
+      "condition": "reassigned",
+      "count": 498
+    },
+    {
+      "split": "meta",
+      "condition": "canonical-support-block",
+      "count": 189
+    },
+    {
+      "split": "meta",
+      "condition": "desynchronized",
+      "count": 189
+    },
+    {
+      "split": "meta",
+      "condition": "empirical",
+      "count": 189
+    },
+    {
+      "split": "meta",
+      "condition": "reassigned",
+      "count": 187
+    },
+    {
+      "split": "test",
+      "condition": "canonical-support-block",
+      "count": 605
+    },
+    {
+      "split": "test",
+      "condition": "desynchronized",
+      "count": 605
+    },
+    {
+      "split": "test",
+      "condition": "empirical",
+      "count": 605
+    },
+    {
+      "split": "test",
+      "condition": "reassigned",
+      "count": 590
+    }
+  ],
+  "sha256": {
+    "manifest.parquet": "f4c4045d512d53bfb1b4e4b4facaaf27c54c8e7765b6afdb18485c55e0cfb723",
+    "masks.npz": "46626df376a377e98d99e6c2c4d026e4758a2121cdfdd971537efd26122fd849",
+    "episodes.parquet": "298673488be18b770be600231e527fe9f8d27a9e73b2fe565b74ff8bf81a92e5"
+  }
+}

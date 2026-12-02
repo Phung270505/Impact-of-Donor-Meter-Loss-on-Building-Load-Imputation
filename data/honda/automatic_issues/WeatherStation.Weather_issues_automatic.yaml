@@ -1,0 +1,448 @@
+WeatherStation.Weather@gap@1516780370:
+  applied_corrections: []
+  comment: gap, 0.979h from 2018-01-24T07:52:50Z to 2018-01-24T08:51:33Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1516783893
+  time_start: 1516780370
+WeatherStation.Weather@gap@1534769857:
+  applied_corrections: []
+  comment: gap, 187.575h from 2018-08-20T12:57:37Z to 2018-08-28T08:32:08Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1535445128
+  time_start: 1534769857
+WeatherStation.Weather@gap@1537445179:
+  applied_corrections: []
+  comment: gap, 336.972h from 2018-09-20T12:06:19Z to 2018-10-04T13:04:37Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1538658277
+  time_start: 1537445179
+WeatherStation.Weather@gap@1540370764:
+  applied_corrections: []
+  comment: gap, 31.964h from 2018-10-24T08:46:04Z to 2018-10-25T16:43:53Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1540485833
+  time_start: 1540370764
+WeatherStation.Weather@gap@1541681498:
+  applied_corrections: []
+  comment: gap, 44.754h from 2018-11-08T12:51:38Z to 2018-11-10T09:36:53Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1541842613
+  time_start: 1541681498
+WeatherStation.Weather@gap@1542892669:
+  applied_corrections: []
+  comment: gap, 26.413h from 2018-11-22T13:17:49Z to 2018-11-23T15:42:36Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1542987756
+  time_start: 1542892669
+WeatherStation.Weather@gap@1557403305:
+  applied_corrections: []
+  comment: gap, 10.783h from 2019-05-09T12:01:45Z to 2019-05-09T22:48:43Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1557442123
+  time_start: 1557403305
+WeatherStation.Weather@gap@1569500285:
+  applied_corrections: []
+  comment: gap, 68.954h from 2019-09-26T12:18:05Z to 2019-09-29T09:15:18Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1569748518
+  time_start: 1569500285
+WeatherStation.Weather@gap@1579428919:
+  applied_corrections: []
+  comment: gap, 27.625h from 2020-01-19T10:15:19Z to 2020-01-20T13:52:48Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1579528368
+  time_start: 1579428919
+WeatherStation.Weather@gap@1585929396:
+  applied_corrections: []
+  comment: gap, 41.312h from 2020-04-03T15:56:36Z to 2020-04-05T09:15:18Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1586078118
+  time_start: 1585929396
+WeatherStation.Weather@gap@1586781740:
+  applied_corrections: []
+  comment: gap, 24.003h from 2020-04-13T12:42:20Z to 2020-04-14T12:42:32Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1586868152
+  time_start: 1586781740
+WeatherStation.Weather@gap@1591688901:
+  applied_corrections: []
+  comment: gap, 24.003h from 2020-06-09T07:48:21Z to 2020-06-10T07:48:33Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1591775313
+  time_start: 1591688901
+WeatherStation.Weather@gap@1591861704:
+  applied_corrections: []
+  comment: gap, 24.003h from 2020-06-11T07:48:24Z to 2020-06-12T07:48:36Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1591948116
+  time_start: 1591861704
+WeatherStation.Weather@gap@1592034507:
+  applied_corrections: []
+  comment: gap, 24.003h from 2020-06-13T07:48:27Z to 2020-06-14T07:48:38Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1592120918
+  time_start: 1592034507
+WeatherStation.Weather@gap@1605693433:
+  applied_corrections: []
+  comment: gap, 22.496h from 2020-11-18T09:57:13Z to 2020-11-19T08:27:00Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1605774420
+  time_start: 1605693433
+WeatherStation.Weather@gap@1611937866:
+  applied_corrections: []
+  comment: gap, 18.751h from 2021-01-29T16:31:06Z to 2021-01-30T11:16:08Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1612005368
+  time_start: 1611937866
+WeatherStation.Weather@gap@1619082374:
+  applied_corrections: []
+  comment: gap, 0.29h from 2021-04-22T09:06:14Z to 2021-04-22T09:23:38Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1619083418
+  time_start: 1619082374
+WeatherStation.Weather@gap@1619084018:
+  applied_corrections: []
+  comment: gap, 2.755h from 2021-04-22T09:33:38Z to 2021-04-22T12:18:57Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1619093937
+  time_start: 1619084018
+WeatherStation.Weather@gap@1619436655:
+  applied_corrections: []
+  comment: gap, 44.265h from 2021-04-26T11:30:55Z to 2021-04-28T07:46:49Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1619596009
+  time_start: 1619436655
+WeatherStation.Weather@gap@1621614025:
+  applied_corrections: []
+  comment: gap, 31.751h from 2021-05-21T16:20:25Z to 2021-05-23T00:05:27Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1621728327
+  time_start: 1621614025
+WeatherStation.Weather@gap@1636460299:
+  applied_corrections: []
+  comment: gap, 68.655h from 2021-11-09T12:18:19Z to 2021-11-12T08:57:38Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1636707458
+  time_start: 1636460299
+WeatherStation.Weather@gap@1637232573:
+  applied_corrections: []
+  comment: gap, 61.265h from 2021-11-18T10:49:33Z to 2021-11-21T00:05:27Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1637453127
+  time_start: 1637232573
+WeatherStation.Weather@gap@1646831302:
+  applied_corrections: []
+  comment: gap, 0.244h from 2022-03-09T13:08:22Z to 2022-03-09T13:23:00Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1646832180
+  time_start: 1646831302
+WeatherStation.Weather@gap@1646921962:
+  applied_corrections: []
+  comment: gap, 24.492h from 2022-03-10T14:19:22Z to 2022-03-11T14:48:54Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1647010134
+  time_start: 1646921962
+WeatherStation.Weather@gap@1656080105:
+  applied_corrections: []
+  comment: gap, 33.84h from 2022-06-24T14:15:05Z to 2022-06-26T00:05:28Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1656201928
+  time_start: 1656080105
+WeatherStation.Weather@gap@1658908313:
+  applied_corrections: []
+  comment: gap, 0.121h from 2022-07-27T07:51:53Z to 2022-07-27T07:59:10Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1658908750
+  time_start: 1658908313
+WeatherStation.Weather@gap@1659102913:
+  applied_corrections: []
+  comment: gap, 34.171h from 2022-07-29T13:55:13Z to 2022-07-31T00:05:27Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1659225927
+  time_start: 1659102913
+WeatherStation.Weather@gap@1660286405:
+  applied_corrections: []
+  comment: gap, 41.423h from 2022-08-12T06:40:05Z to 2022-08-14T00:05:28Z
+  correction: substitute
+  correction_params:
+    substitution_meter: WeatherHistory.Obertshausen
+    substitution_urns:
+      WeatherStation.Weather.Igc: WeatherForecast.MB.HRI-EU.Forecast0.Igc
+      WeatherStation.Weather.Igm: WeatherForecast.MB.HRI-EU.Forecast0.Igm
+      WeatherStation.Weather.Ua: WeatherHistory.Obertshausen.humidity
+  details:
+    stuck: false
+  reason: gap
+  reference: WeatherStation.Weather
+  time_end: 1660435528
+  time_start: 1660286405

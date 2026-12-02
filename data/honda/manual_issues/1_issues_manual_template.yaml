@@ -1,0 +1,22 @@
+H1.K11@gap@1532000040:  # Issue ID (<meter>@<issue type>@<beginning tima stamp of issue>)
+  applied_corrections: []  # leave empty list
+  comment: gap, 0.0h from 2018-07-19T11:34:00Z to 2018-07-20T14:56:00Z  # user readable comment (does not have to be machine-readable)
+  correction: integrate_pw  # recommended correction method (see monitoring_dataset_generator/core/interfaces.py --> Corrections)
+  correction_params: {}   # correction parameters depending on method (more sophisticated)
+  details:
+    stuck: false
+  reason: gap  # issue class (see monitoring_dataset_generator/core/interfaces.py --> Reasons)
+  reference: H1.K11  # meter
+  time_end: 1532098560  # end-time of the issue (last erroneous timestamp) as unix time stamp
+  time_start: 1532000040  # start-time of the issue (first erroneous timestamp) as unix time stamp
+H1.K11@gap@1540916040:
+  applied_corrections: []
+  comment: gap, 0.0h from 2018-10-30T16:14:00Z to 2018-11-01T14:39:12Z
+  correction: integrate_pw
+  correction_params: {}
+  details:
+    stuck: false
+  reason: gap
+  reference: H1.K11
+  time_end: 1541083152
+  time_start: 1540916040

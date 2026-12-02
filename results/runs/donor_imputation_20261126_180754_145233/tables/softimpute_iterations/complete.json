@@ -1,0 +1,25 @@
+{
+  "recipe": {
+    "version": 2,
+    "inputs": {
+      "trained_softimpute_sha256": "53a79a838a19afba92fcc1f9a15cb13426d3bab5acfbfd5330b693bbb2018ba9",
+      "results/runs/donor_imputation_20261126_180754_145233/periods/2023/controlled/manifest.parquet": "f81a296023342247de9f6929ae72a6ce4f5418cdd32e6e4869a5c41fdbd16f9f",
+      "results/runs/donor_imputation_20261126_180754_145233/periods/2023/controlled/masks.npz": "d8d66048b80dae38a366e2a866a6ddea5648c5ed609c2c292c9114c054b77ff2",
+      "results/runs/donor_imputation_20261126_180754_145233/periods/2023/point_results.parquet": "e883b96ee63706b82c1ff4a83a02361c0de6d45e62a0975908be7586090e5ab3",
+      "results/runs/donor_imputation_20261126_180754_145233/reference/values.parquet": "98a6f490fd9567654b777203d74c9c03f6c08936f0ee9f4e6f33e8d232ff025f"
+    },
+    "primary_iterations": 500,
+    "audit_iterations": 50,
+    "selected": {
+      "shrinkage": 0.01
+    }
+  },
+  "instances": 4794,
+  "csv_sha256": "414bc701936743f7b3383077f4cd310a8abff717905dbd9bcd0fdb5d48f6b50c",
+  "training": false,
+  "additional_inference_seconds": 617.609000000055,
+  "nmae_50": 6.998500015706031,
+  "nmae_500": 6.221176522191287,
+  "convergence_50": 0.052982895285773886,
+  "convergence_500": 0.9972882770129329
+}

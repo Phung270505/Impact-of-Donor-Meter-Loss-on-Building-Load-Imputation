@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "execution_mode": "full",
+  "fingerprint": "dded7d9078ad4c5a2bfd98457f4a00cfe844f75c90e5de14a0a09e7efbf668c6",
+  "paper_id": "donor_imputation",
+  "declared_runs": 3,
+  "completed_runs": 3,
+  "reports": [
+    {
+      "period": ".",
+      "report_sha256": "779d7da74d07a4af937998ba5a0f269a0be552e5389c6c84538895f08bc2b70e"
+    },
+    {
+      "period": "folds\\temporal_2021",
+      "report_sha256": "bff8740d55af5166fc7f70b632d9cc11e09becb07450673f75a550062dee5df9"
+    },
+    {
+      "period": "folds\\temporal_2022",
+      "report_sha256": "1ca2059a15cc376127fbf3ed0e82d43845644cd66e0cba96a7317c1e9665f835"
+    }
+  ],
+  "result_reuse": "own_run_only"
+}

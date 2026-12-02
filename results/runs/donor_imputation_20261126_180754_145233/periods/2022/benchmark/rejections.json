@@ -1,0 +1,195 @@
+[
+  {
+    "episode_id": "7d3eda9790eff36cdbc2",
+    "split": "meta",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment"
+  },
+  {
+    "episode_id": "14088d82cf9a22229816",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "39f2b6a4a687346c9d4a",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "694c86a8d5009ba5e062",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "b575f08f2287e02f30df",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "d953a92914b67cb8080b",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "4928be0edd29fd821d65",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "70424f380e9328f58a8f",
+    "split": "meta",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "6e95269e78b9ad385e29",
+    "split": "meta",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment"
+  },
+  {
+    "episode_id": "83406b9bcf12bcd10485",
+    "split": "meta",
+    "reason": "no_matched_reference_window"
+  },
+  {
+    "episode_id": "32946c882c0e65152071",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "c36d209cbef4ab14e3d4",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "e7c1be9ba2cab8188037",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "502095362b2b805ecc5e",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "199ffbb5ae2e6952a0bc",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "acfc754729410e3a0539",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "e030f305dd9620424230",
+    "split": "calibration",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "ff355fada38c5d0d5096",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "8f49e2d9154ad3599005",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "5025f514f171d9ea2415",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "87107ae9c1bd9ef5e007",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "a2fbccf2666149649c80",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "9feef837f80959d93862",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "434dd37f72fde75a9e9b",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "d424c172ae83a814874b",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "9c4d8357ec5509cab505",
+    "split": "test",
+    "reason": "span_or_channel_outside_panel"
+  },
+  {
+    "episode_id": "7e0458f03f6bfee29048",
+    "split": "test",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment"
+  },
+  {
+    "episode_id": "793793880eab3a7480f3",
+    "split": "test",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment"
+  },
+  {
+    "episode_id": "7d3eda9790eff36cdbc2",
+    "target": "H1.Z23",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "7d3eda9790eff36cdbc2",
+    "target": "H1.Z20",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "6e95269e78b9ad385e29",
+    "target": "V.Z81",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "7e0458f03f6bfee29048",
+    "target": "H2.Z61",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "7e0458f03f6bfee29048",
+    "target": "H2.T.Z34",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "793793880eab3a7480f3",
+    "target": "H2.Z69",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  },
+  {
+    "episode_id": "793793880eab3a7480f3",
+    "target": "H2.Z70",
+    "condition": "reassigned",
+    "reason": "No group-distinct, scale-compatible effective-count-matched reassignment",
+    "target_role": "supplemental"
+  }
+]

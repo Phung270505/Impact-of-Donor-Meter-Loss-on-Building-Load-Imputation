@@ -1,0 +1,13 @@
+H3.ZE51@transformer_factor@wrong:
+  applied_corrections: []
+  comment: after installation the current transformer factor of the utility company meter (500:5) was used instead of the meters own (400:5)
+  correction: transformer_factor
+  correction_params:
+    scaling_factor: 0.75
+    scaling_offsets:
+      W: 0
+  details:
+  reason: transformer_factor
+  reference: H3.ZE51
+  time_start: "2022/03/22 12:37:37+0100"
+  time_end: "2024/05/07 14:15:30+0300"

@@ -1,0 +1,26 @@
+{
+  "run_id": "donor_imputation_20261126_180754_145233",
+  "research_inputs_sha256": {
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/point_results.parquet": "6ec713523f8bc414ed21e9fb3f1c4d57681cc0636794f1f58b959316dc863f5e",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/selection.json": "4e68a59a16ba50708846df25e1a5d69945735c0cc8149a13d5d3ca0b6fcbaf8f",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2021/runtime_diagnostics.csv": "568be3ab37a91336413b658188c71af4b14e1ada260986a43abb4b0a804f6bd0",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/point_results.parquet": "44b7a3af25969595760c90606c2321350dd95b3f4bf47bfffc7e525db0988784",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/selection.json": "06eceeb3a3393143811ba540b1b3f0220a8ed297990c7ef0a2b105e70e592978",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2022/runtime_diagnostics.csv": "08fce9ed18b613db734c443dbbc6072dfd0eddeb43e332059bbc7824e1611580",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/point_results.parquet": "e883b96ee63706b82c1ff4a83a02361c0de6d45e62a0975908be7586090e5ab3",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/selection.json": "71197924f07a66594449a0d5eac89563dcd9528425352b9eed8fd7dd6d73fdd4",
+    "results/runs/donor_imputation_20261126_180754_145233/periods/2023/runtime_diagnostics.csv": "fa9b5f239a58ddbc9fdb21fd5207066bb6c3f75330cbe64404ec47a1810beb12"
+  },
+  "files": {
+    "donor_power.csv": "8e7d95fa4b6e28cddd05440d3ca0f4dc20e8f24d1ab83422d6840922d384c0ea",
+    "influence.csv": "fb5b6ddf7302e95fe6f2f6cf344ba17fbb1665d59bde3eab9cc4793e6eba733b",
+    "meter_balanced.csv": "fcffda0224667516453b2fd7a727af999b67c196f57ca8acdbed4ac43e7d3b76",
+    "model_quality.csv": "7a12349477eac839071ffa2a90e6c540fdf638017cf2a5f5accfee04ccdea8da",
+    "power_grid.csv": "221bb5cbcd83e984e6eefa80552ec770352356a3a19acb11f4669b651cc58cfd",
+    "power_interactions.csv": "ac8ae8df635b4fc336ce5c6b7c96c6759a83a627779ca991a0e107119771f71f",
+    "versus_linear.csv": "62d98d85830a8f914384be500a7a143d8fc8f87c43883fceb3248ef6edc705a1"
+  },
+  "prior_test_exposure": true,
+  "analysis": "Post-exposure power reconstruction; six-model Holm family per period",
+  "bootstrap": 5000
+}

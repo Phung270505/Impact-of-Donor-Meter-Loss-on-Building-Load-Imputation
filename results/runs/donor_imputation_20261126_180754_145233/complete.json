@@ -1,0 +1,58 @@
+{
+  "run_id": "donor_imputation_20261126_180754_145233",
+  "status": "complete",
+  "periods": {
+    "2021": {
+      "streams": 20,
+      "instances": 5266,
+      "score_rows": 105320
+    },
+    "2022": {
+      "streams": 20,
+      "instances": 6122,
+      "score_rows": 122440
+    },
+    "2023": {
+      "streams": 20,
+      "instances": 7199,
+      "score_rows": 143980
+    }
+  },
+  "prior_test_exposure": true,
+  "numeric_tables": 10,
+  "figures": 11,
+  "figure_directory": "analysis/generated/donor_imputation_20261126_180754_145233",
+  "stages": {
+    "preflight": {
+      "seconds": 21.609
+    },
+    "reference": {
+      "seconds": 1036.906
+    },
+    "training_and_scoring": {
+      "seconds": 266004.735
+    },
+    "analysis_and_figures": {
+      "seconds": 684.703
+    }
+  },
+  "environment": {
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "versions": {
+      "numpy": "2.3.1",
+      "pandas": "2.3.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.3.0",
+      "torch": "2.6.0+cu124",
+      "pypots": "1.5",
+      "pyarrow": "22.0.0",
+      "tqdm": "4.67.1",
+      "energy-gap": "1.0.0",
+      "statsmodels": "0.14.5"
+    }
+  },
+  "execution_mode": "full",
+  "source_fingerprint": "529544287afa746075120039aeea9ee7d640d3a197911e9e9156809c60198e43"
+}

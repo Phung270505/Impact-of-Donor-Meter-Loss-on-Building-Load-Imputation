@@ -1,0 +1,24 @@
+H2.Z311@transformer_factor@wrong:
+  applied_corrections: []
+  comment: after installation the current transformer factor of the utility company meter (500:5) was used instead of the meters own (400:5)
+  correction: transformer_factor
+  correction_params:
+    scaling_factor: 0.8
+    scaling_offsets:
+      W: 0
+  details:
+  reason: transformer_factor
+  reference: H2.Z311
+  time_start: "2020/06/25 09:00:00+0200"
+  time_end: "2021/02/10 14:32:00+0100"
+H2.Z311@gap@energy_offline:
+  applied_corrections: []
+  comment: gap, meter online, transformer meter normal but no power or energy measured, main meter also shows no issues
+  correction: pw_correction
+  correction_params: {}
+  details:
+    stuck: true
+  reason: gap
+  reference: H2.Z311
+  time_start: "2020/11/12 11:08:49+0100"
+  time_end: "2020/11/16 08:27:26+0100"

@@ -1,0 +1,13 @@
+H1.Z19@transformer_factor@removal:
+  applied_corrections: []
+  comment: "Z19 Munters: installation was removed in November 2022, due to an open current transformer it measured magnetic stray fields of the nearby CHP cable since March 2022, this was corrected in March 2024"
+  correction: transformer_factor
+  correction_params:
+    scaling_factor: 0.0
+    scaling_offsets:
+      W: 0
+  details:
+  reason: transformer_factor
+  reference: H2.Z311
+  time_start: "2022/03/01 00:00:00+0100"
+  time_end: "2024/04/01 00:00:00+0100"
