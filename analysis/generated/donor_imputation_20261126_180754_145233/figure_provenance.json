@@ -88,5 +88,34 @@
       "fig7": "b136d43972abe4564623ea6b30b31e5729379bced6f903f1184dae727b05db6e"
     },
     "raster_dpi": 300
+  },
+  "publication_artwork": {
+    "run_id": "donor_imputation_20261126_180754_145233",
+    "source_git_revision": "b7b8e3b04c0516bf2976e74330bd10ed4c8c86d4",
+    "manuscript_figure_manifest_sha256": "2191c8e051b47a43184ed4ed694e9ea3ca029685450d119e95417512350607ae",
+    "files_sha256": {
+      "figures/honda_coverage_and_gaps.png": "eef8fb15b89799e0b43d6a032cc5f40d9be80873bd07bc7cd1b030fe40e33fa6",
+      "figures/honda_coverage_and_gaps.pdf": "fe80d621ac29eb15336a8c5dea7b5947b42749bb80e696732b76214cc24fffec",
+      "figures/fig01_intervention.png": "7964621d4adf28effdde00b2c3d7576e2f1a8b8d5beb225a4d50aa977aa6b3e4",
+      "figures/fig01_intervention.pdf": "377185911d3af9b134e20b74ffabaeea6e298ab37aa497b2be3263078ff490f9",
+      "figures/honda_window_and_masks.png": "49734eb6d46d94fbdd067054944b7d8c1843e97e63318266696f948424b216b9",
+      "figures/honda_window_and_masks.pdf": "1ba911089bdf61630a842354f30180570ca4376fe5bf606d46e2475f176558d2",
+      "figures/fig02_composition.png": "2653eeed71dfe38d81b80117fd0c10470eada8b8cf977fb6a60d3be610285b7f",
+      "figures/fig02_composition.pdf": "44e7a78b2167135bfba09402c40ae9b2d2fe1098dd1e4630843560febb05b64a",
+      "figures/fig03_model_information.png": "93e88eaf6282af1c7efb1b84c3831b10d7a374224d7515d7b2390f193eee48d8",
+      "figures/fig03_model_information.pdf": "03d19abbe77faf0a4f0a01156ffb07481d02043f47c708a5d1db2d20206d4389",
+      "figures/classical_imputer_workflows.png": "616066616d8f5ada11b7dd6c1460ea526484801c917eda2db801c79558f1b166",
+      "figures/classical_imputer_workflows.pdf": "576527aa9aba8792791a61fc7a41e9dff55f5f57b4dc63ec400066c7ce7cf20e",
+      "figures/saits_and_brits_architectures.png": "7269ae87d1ec04bb03694f2ccb530aae223b5173c8e00c093c7c126fc0b36e4a",
+      "figures/saits_and_brits_architectures.pdf": "38acf9396bc896b379df8b954d813b4a93b096c542ab19f2b6fdb8bfa83c4885",
+      "figures/fig04_power_grid.png": "6caa022353c7de7aa2b20566e92d226b42518c54ebe520a85a3345f6aa83a048",
+      "figures/fig04_power_grid.pdf": "a351613e15f5a35b42c6c29de7c3216f71caa5aa490b9376d4c5ac0b62c5822e",
+      "figures/fig05_donor_effects.png": "abcca228c9f3e8994c03a765d26e87cc29df1bb1f13c8599f66ce52314f9c768",
+      "figures/fig05_donor_effects.pdf": "546e648cc8135cc2287372926e49971295c552db22421ec2cd08647f19de547c",
+      "figures/paired_reconstruction_examples.png": "e814e6977345d760a15b25d2a265595e0f2d1994ab73bcc58b9f104b687b067f",
+      "figures/paired_reconstruction_examples.pdf": "bbde2cbab01d5d89fb4ea1b99e67ecc39c01707f921a9560b2d8f992130a8d5b",
+      "figures/fig06_robustness.png": "2d38e88df50d259830306d53737024b66eefa395527a0f74773140020db1d2b8",
+      "figures/fig06_robustness.pdf": "5c96166dd50b71e4e867bf82990536a8469d40ba625a36a5be8b08f23ff3d9d6"
+    }
   }
 }
